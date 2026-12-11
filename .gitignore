@@ -6,3 +6,5 @@ offgridpro.db
 .env
 *.log
 *.pid
+
+.venv/

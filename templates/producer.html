@@ -77,6 +77,11 @@
             #chatBox { width:280px; right:-10px; }
         }
     </style>
+<style id="ogp-pricing-dashboard-style">
+.ogp-pricing-config-card{max-width:1400px;margin:18px auto 20px;padding:19px 22px;border:1px solid #dfe8dd;border-radius:15px;background:linear-gradient(115deg,#fff,#f7faf5);box-shadow:0 8px 24px rgba(21,50,28,.05)}
+.ogp-pricing-config-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.ogp-pricing-config-head span:first-child{color:#34764a;font-size:.59rem;font-weight:900;letter-spacing:.14em}.ogp-pricing-config-head h3{margin:5px 0 0;color:#122419;font-size:1rem}.ogp-pricing-config-pill{padding:6px 9px;border-radius:999px;background:#eef5eb;color:#55745b;font-size:.52rem;font-weight:900;white-space:nowrap}.ogp-pricing-config-meta{margin:12px 0;color:#758276;font-size:.62rem}.ogp-pricing-config-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.ogp-pricing-config-grid>div{padding:13px;border:1px solid #e8eee6;border-radius:10px;background:#fff}.ogp-pricing-config-grid small{display:block;color:#7b887d;font-size:.58rem}.ogp-pricing-config-grid strong{display:block;margin-top:6px;color:#17331f;font-size:1.03rem}.ogp-pricing-config-grid .ogp-pricing-config-saving strong{color:#277b4c}.ogp-pricing-config-card p{margin:11px 0 0;color:#89948a;font-size:.59rem;line-height:1.5}.ogp-pricing-config-pending{display:grid;gap:5px;margin-top:13px;padding:14px;border-radius:10px;background:#f5f8f3;color:#425b48}.ogp-pricing-config-pending strong{font-size:.75rem}.ogp-pricing-config-pending span{font-size:.64rem;color:#7d8a7e;line-height:1.5}
+@media(max-width:680px){.ogp-pricing-config-grid{grid-template-columns:1fr 1fr}.ogp-pricing-config-card{margin:12px;padding:15px}.ogp-pricing-config-head{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body>
     <nav class="navbar">
@@ -86,22 +91,36 @@
             <a href="/logout" class="logout">🚪 Logout</a>
         </div>
     </nav>
+<section class="ogp-pricing-config-card" aria-label="Your local pricing profile">
+  <div class="ogp-pricing-config-head"><div><span>YOUR LOCAL ENERGY TERMS</span><h3>Rate & value comparison</h3></div><span class="ogp-pricing-config-pill">TIER + CLUSTER BASED</span></div>
+  {% if pricing and pricing.get('variable') %}
+    <div class="ogp-pricing-config-pending"><strong>Several local offers may apply.</strong><span>Your rate depends on the producer tier, energy mode and agreed time window for the selected match. The exact DisCo benchmark, customer rate and earnings split will be displayed before a transaction.</span></div>
+  {% elif pricing and pricing.get('id') %}
+    <div class="ogp-pricing-config-meta">{{ pricing.get('rule_name') or 'Matched pricing profile' }} · {{ pricing.get('cluster_key') or 'Local cluster' }} · {{ pricing.get('energy_mode','direct_solar')|replace('_',' ')|title }}</div>
+    {% if current_user.role == 'consumer' %}
+      <div class="ogp-pricing-config-grid">
+        <div><small>{{ pricing.get('disco_name') or 'DisCo benchmark' }} · Band {{ pricing.get('disco_band') or '—' }}</small><strong>{% if pricing.get('disco_reference_rate') is not none %}₦{{ '%.2f'|format(pricing.get('disco_reference_rate')) }}/kWh{% else %}Not configured{% endif %}</strong></div>
+        <div><small>OffGridPro local rate</small><strong>{% if pricing.get('effective_customer_rate_per_kwh') is not none %}₦{{ '%.2f'|format(pricing.get('effective_customer_rate_per_kwh')) }}/kWh{% else %}Not configured{% endif %}</strong></div>
+        <div class="ogp-pricing-config-saving"><small>Difference per kWh</small><strong>{% if pricing.get('saving_per_kwh') is not none %}{% if pricing.get('saving_per_kwh') >= 0 %}₦{{ '%.2f'|format(pricing.get('saving_per_kwh')) }} lower{% else %}₦{{ '%.2f'|format(-pricing.get('saving_per_kwh')) }} higher{% endif %}{% else %}Awaiting rate{% endif %}</strong></div>
+      </div>
+    {% else %}
+      <div class="ogp-pricing-config-grid">
+        <div><small>Customer energy rate</small><strong>{% if pricing.get('effective_customer_rate_per_kwh') is not none %}₦{{ '%.2f'|format(pricing.get('effective_customer_rate_per_kwh')) }}/kWh{% else %}Not configured{% endif %}</strong></div>
+        <div><small>Your producer share</small><strong>{% if pricing.get('producer_share_pct') is not none %}{{ '%.2f'|format(pricing.get('producer_share_pct')) }}%{% else %}Not configured{% endif %}</strong></div>
+        <div class="ogp-pricing-config-saving"><small>Indicative producer value</small><strong>{% if pricing.get('producer_value_per_kwh') is not none %}₦{{ '%.2f'|format(pricing.get('producer_value_per_kwh')) }}/kWh{% else %}Awaiting split{% endif %}</strong></div>
+      </div>
+    {% endif %}
+    <p>Terms are tied to the matched local offer. The transaction record keeps the applicable rate and revenue split used at the time of the agreement.</p>
+  {% else %}
+    <div class="ogp-pricing-config-pending"><strong>Your local terms are being configured.</strong><span>Your DisCo band, participant tier, local cluster and energy mode determine the comparison shown here. No generic tariff or fixed discount has been assumed.</span></div>
+  {% endif %}
+</section>
+
 
     <div class="container">
-        <!-- Live Status -->
-        <div class="card" style="background:#f0fdf4; border-color:#22c55e;">
-            <div style="display:flex; align-items:center; gap:10px;">
-                <span class="live-indicator live-on"></span>
-                <span style="font-weight:bold; color:#166534;">☀️ System Online – Producing Power</span>
-                <span style="margin-left:auto; color:#166534; font-size:0.9rem;" id="productionStatus">Exporting: 2.1 kW</span>
-            </div>
-            <div style="display:flex; gap:20px; margin-top:10px; flex-wrap:wrap;">
-                <div><span style="color:#64748b;">Current Generation:</span> <strong id="currentGeneration">3.5 kW</strong></div>
-                <div><span style="color:#64748b;">Current Export:</span> <strong id="currentExport">2.1 kW</strong></div>
-                <div><span style="color:#64748b;">Remaining Excess:</span> <strong id="remainingExcess">{{ user['excess'] or '3.2 kWh' }}</strong></div>
-                <div><span style="color:#64748b;">Today's Earnings:</span> <strong id="todayEarnings">₦0.00</strong></div>
-            </div>
-        </div>
+
+        <!-- Node / profile status -->
+        <div class="card" style="background:#f6faf4;border-color:#dce9d9;"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span class="live-indicator live-off"></span><strong style="color:#355b3d;">Producer profile ready · node connection pending</strong><span style="margin-left:auto;color:#718172;font-size:.78rem;">Awaiting verified node telemetry</span></div><div style="display:flex;gap:20px;flex-wrap:wrap;margin-top:10px;font-size:.82rem;"><div>Solar capacity: <strong>{{ user['capacity'] or 'Not set' }}</strong></div><div>Estimated surplus: <strong>{{ user['excess'] or 'Not set' }}</strong></div><div>Today’s earnings: <strong>₦{{ today_earnings|round(2) }}</strong></div></div></div>
 
         <!-- Stats -->
         <div class="grid-4">
@@ -110,7 +129,7 @@
                 <div class="stat-label">Solar Capacity</div>
             </div>
             <div class="card">
-                <div class="stat-number stat-green">{{ user['excess'] or '0kWh' }}</div>
+                <div class="stat-number stat-green">{{ user['excess'] or 'Not set' }}</div>
                 <div class="stat-label">Current Excess</div>
             </div>
             <div class="card">
@@ -118,38 +137,12 @@
                 <div class="stat-label">Total Earnings</div>
             </div>
             <div class="card">
-                <div class="stat-number stat-blue" id="todayEarningsStat">₦0.00</div>
+                <div class="stat-number stat-blue" id="todayEarningsStat">₦{{ today_earnings|round(2) }}</div>
                 <div class="stat-label">Today's Earnings</div>
             </div>
         </div>
 
-        <!-- Active Consumers (Who you're giving power to) -->
-        <div class="card">
-            <h3>🔌 Active Consumers</h3>
-            <div id="activeConsumers">
-                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #e2e8f0;">
-                    <span><span class="live-indicator live-on"></span> <strong>Mama Bose</strong></span>
-                    <span>📍 Awkunanaw</span>
-                    <span>⚡ 1.2 kW</span>
-                    <span style="color:#22c55e;">● Active</span>
-                </div>
-                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #e2e8f0;">
-                    <span><span class="live-indicator live-off"></span> <strong>Mr. Emeka</strong></span>
-                    <span>📍 GRA</span>
-                    <span>⚡ 0 kW</span>
-                    <span style="color:#ef4444;">○ Offline</span>
-                </div>
-                <div style="display:flex; justify-content:space-between; padding:10px 0;">
-                    <span><span class="live-indicator live-off"></span> <strong>Mrs. Obi</strong></span>
-                    <span>📍 Independence Layout</span>
-                    <span>⚡ 0 kW</span>
-                    <span style="color:#ef4444;">○ Offline</span>
-                </div>
-            </div>
-            <div style="margin-top:8px; font-size:0.8rem; color:#64748b;">
-                🔒 Privacy: Consumers are shown anonymously unless both parties agree to share names.
-            </div>
-        </div>
+        <div class="card"><h3>Local demand connections</h3><p style="color:#647568;font-size:.84rem;line-height:1.6;">Matched consumer interest appears here when an eligible local offer, pricing profile and site connection are ready. Your dashboard will show real transaction activity—not generated live readings.</p><a href="/admin/network-map" style="color:#2b7045;font-weight:800;font-size:.78rem;text-decoration:none;">Explore local clusters ↗</a></div>
 
         <!-- Pending Requests -->
         <div class="card">
@@ -292,25 +285,11 @@
         });
 
         // ============================================
-        // Simulate live updates
-        // ============================================
-        function simulateLiveData() {
-            const generation = (Math.random() * 2 + 2).toFixed(1);
-            const exportPower = (Math.random() * 1.5 + 1).toFixed(1);
-            const earnings = (Math.random() * 500 + 100).toFixed(2);
-            document.getElementById('currentGeneration').textContent = `${generation} kW`;
-            document.getElementById('currentExport').textContent = `${exportPower} kW`;
-            document.getElementById('productionStatus').textContent = `Exporting: ${exportPower} kW`;
-            document.getElementById('todayEarnings').textContent = `₦${earnings}`;
-            document.getElementById('todayEarningsStat').textContent = `₦${earnings}`;
-        }
+        // Live node telemetry is intentionally not fabricated. Earnings are sourced from completed trade records.
 
-        // ============================================
-        // Init
-        // ============================================
         document.addEventListener('DOMContentLoaded', () => {
-            simulateLiveData();
-            setInterval(simulateLiveData, 5000);
+
+
         });
     </script>
 </body>
