@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071b13">
-<title>OffGridPro | Let your solar earn. Bring down your power cost.</title>
-<meta name="description" content="Put eligible daytime solar surplus to work or find a more affordable local electricity option. OffGridPro connects solar owners with nearby homes and businesses through a coordinated local energy network.">
+<title>OffGridPro | Distributed energy, intelligently coordinated.</title>
+<meta name="description" content="OffGridPro coordinates distributed solar, storage and local electricity demand through GridFlow, connected Producer and Receiver Nodes, and community-powered energy networks.">
 <link rel="icon" href="{{ url_for('static', filename='brand/offgridpro-emblem.webp') }}" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -57,7 +57,7 @@
 
 <style id="ogp-interactive-upgrade">
 /* OffGridPro landing batch 01 — scoped styles; preserves existing brand-entry CSS. */
-:root{--ogp-ink:#0a1510;--ogp-ink-2:#101f17;--ogp-ink-3:#172b20;--ogp-green:#1b7049;--ogp-green-bright:#52c98a;--ogp-green-soft:#e8f3eb;--ogp-gold:#d8ad5b;--ogp-gold-bright:#f0c875;--ogp-paper:#f5f7f3;--ogp-white:#fff;--ogp-text:#17231b;--ogp-muted:#65746a;--ogp-line:#dfe7df;--ogp-radius:22px;--ogp-shadow:0 24px 70px rgba(11,35,21,.12)}
+:root{--ogp-ink:#0b1710;--ogp-ink-2:#14241a;--ogp-ink-3:#1b3022;--ogp-green:#2b6844;--ogp-green-bright:#79aa83;--ogp-green-soft:#eaf0e8;--ogp-gold:#c9a66a;--ogp-gold-bright:#e2c184;--ogp-paper:#f3f3ed;--ogp-white:#fff;--ogp-text:#17231b;--ogp-muted:#68746b;--ogp-line:#dfe4da;--ogp-radius:16px;--ogp-shadow:0 18px 48px rgba(11,35,21,.10)}
 .ogp-site{position:relative;isolation:isolate;width:100%;overflow:hidden;background:var(--ogp-paper);color:var(--ogp-text);font-family:Inter,Manrope,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .ogp-site *{box-sizing:border-box}
 .ogp-site section{margin:0;padding:0;scroll-margin-top:92px}
@@ -820,6 +820,63 @@
 @media(max-width:650px){.ogp-node-section{padding:78px 0}.ogp-node-heading{margin-bottom:24px}.ogp-node-family-switch{gap:6px}.ogp-node-family-switch button{min-width:0;flex:1;padding:10px;font-size:.68rem}.ogp-node-family-switch button small{font-size:.51rem}.ogp-node-photo-viewer{min-height:480px}.ogp-node-photo-hud{top:13px;left:12px;right:12px;font-size:.44rem}.ogp-node-photo-scene{inset:38px 0 49px}.ogp-node-assembled-photo{width:92%;height:85%}.ogp-node-photo-part{width:116px;padding:6px;border-radius:10px}.ogp-part-photo{height:59px}.ogp-node-photo-part b{font-size:.55rem}.ogp-node-photo-part small{font-size:.45rem}.ogp-node-photo-viewer.is-exploded .part-meter{--part-x:-112px!important;--part-y:-120px!important}.ogp-node-photo-viewer.is-exploded .part-controller{--part-x:2px!important;--part-y:-160px!important}.ogp-node-photo-viewer.is-exploded .part-switch{--part-x:112px!important;--part-y:-120px!important}.ogp-node-photo-viewer.is-exploded .part-protection{--part-x:-112px!important;--part-y:16px!important}.ogp-node-photo-viewer.is-exploded .part-power{--part-x:2px!important;--part-y:40px!important}.ogp-node-photo-viewer.is-exploded .part-terminals{--part-x:112px!important;--part-y:16px!important}.ogp-node-photo-viewer.is-exploded .part-comms{--part-x:2px!important;--part-y:158px!important}.ogp-node-controls{gap:6px}.ogp-node-control{min-height:37px;padding:0 10px;font-size:.57rem}.ogp-node-zoom-controls button{width:37px;height:37px}.ogp-node-component-bar{font-size:.45rem}.ogp-node-side-panel{display:block;padding:19px}.ogp-node-role-points{display:grid}.ogp-node-ai-panel{grid-template-columns:1fr;padding:17px}.ogp-node-ai-panel form{display:grid;grid-template-columns:1fr auto}.ogp-node-dialog-body{grid-template-columns:1fr;padding:15px;gap:15px}.ogp-node-dialog-photo-frame{min-height:190px;max-height:230px}.ogp-node-dialog-copy h3{font-size:1.4rem}.ogp-node-dialog-copy p{margin:9px 0;font-size:.68rem}}
 @media(prefers-reduced-motion:reduce){.ogp-node-photo-part,.ogp-node-assembled-photo,.ogp-node-control{transition:none!important;animation:none!important}}
 
+
+/* Green refresh: restrained surface treatment and stronger editorial hierarchy. */
+.ogp-site{background:#f3f3ed;color:#18241b}
+.ogp-site h1,.ogp-site h2,.ogp-site h3{font-family:Manrope,Inter,"Segoe UI",Arial,sans-serif}
+.ogp-shell{width:min(1220px,calc(100% - 64px))}
+.ogp-section{padding:92px 0!important}
+.ogp-nav-wrap{background:rgba(9,22,14,.97);border-bottom-color:rgba(205,166,106,.18)}
+.ogp-brand-name span{color:#c9a66a}
+.ogp-nav-links>a:hover,.ogp-signin:hover{color:#e2c184}
+.ogp-hero{background:radial-gradient(ellipse at 72% 18%,rgba(91,133,91,.16),transparent 34%),linear-gradient(122deg,#09140d 0%,#13271a 60%,#172d20 100%)}
+.ogp-hero:after{border-color:rgba(201,166,106,.08);box-shadow:0 0 0 68px rgba(201,166,106,.018),0 0 0 136px rgba(201,166,106,.012)}
+.ogp-hero h1{font-weight:820;letter-spacing:-.064em}
+.ogp-hero h1 span{color:#c9a66a}
+.ogp-hero-visual{border-radius:16px;border-color:rgba(227,216,189,.22);background:#17291d;box-shadow:0 25px 62px rgba(0,0,0,.28)}
+.ogp-hero-photo{filter:saturate(.94) contrast(1.08)}
+.ogp-hero-photo-shade{background:linear-gradient(180deg,rgba(7,17,11,.02) 0%,rgba(7,17,11,.12) 35%,rgba(7,17,11,.88) 100%),linear-gradient(90deg,rgba(9,22,14,.06),rgba(9,22,14,.24))}
+.ogp-button{border-radius:9px;box-shadow:none}
+.ogp-button-gold{background:linear-gradient(135deg,#dfc18a,#c6a064);color:#182319;box-shadow:0 8px 20px rgba(201,166,106,.14)}
+.ogp-button-gold:hover{background:linear-gradient(135deg,#e8d1a5,#d2ad72);box-shadow:0 11px 26px rgba(201,166,106,.2)}
+.ogp-button-dark{background:#183322}
+.ogp-button-dark:hover{background:#28553a}
+.ogp-text-link{color:#2b6844}
+.ogp-eyebrow-dark,.ogp-capability-tag{color:#4d7857}
+.ogp-section-head h2{font-weight:790;color:#17251a;letter-spacing:-.052em}
+.ogp-section-head h2 span{color:#507b59}
+.ogp-section-head p{color:#68736a}
+.ogp-reality-card,.ogp-platform-card,.ogp-pricing-card{border-radius:13px;box-shadow:0 12px 30px rgba(16,40,23,.07)}
+.ogp-reality-image img,.ogp-panel-direct-visual img{filter:saturate(1.02) contrast(1.04)}
+.ogp-card-index{color:#9a7c4e}
+.ogp-network-starter{border-radius:13px;background:linear-gradient(112deg,#edf1e8,#fff 56%,#f5f0e4);box-shadow:0 10px 28px rgba(16,48,28,.045)}
+.ogp-network-sample{border-radius:9px}
+.ogp-evidence-stat strong{color:#1d3925}
+.ogp-scale-card{border-radius:14px}
+.ogp-flow-frame{border-radius:14px}
+.ogp-node-photo-viewer{border-radius:13px}
+.ogp-node-side-panel{border-radius:13px}
+.ogp-node-photo-part{border-radius:10px}
+.ogp-node-control{border-radius:8px}
+.ogp-pricing-card{border-radius:13px}
+.ogp-trust-points>div{border-bottom-color:rgba(201,166,106,.2)}
+.ogp-community-investment{border-color:rgba(201,166,106,.25);background:linear-gradient(110deg,#102016 0%,#172c1e 57%,#213426 100%)}
+.ogp-community-investment .ogp-frontier-copy h2{max-width:650px}
+.ogp-community-investment .ogp-frontier-tags span{border-color:rgba(201,166,106,.28);color:#e2c184;background:rgba(201,166,106,.07)}
+.ogp-community-investment .ogp-frontier-art{filter:saturate(.75)}
+.ogp-traction-strip{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:22px;margin:0 0 28px;padding:18px 22px;border:1px solid rgba(43,104,68,.16);border-left:3px solid #c9a66a;border-radius:12px;background:linear-gradient(105deg,#102117,#183323);color:#f4f4ed}
+.ogp-traction-strip>div{display:grid;grid-template-columns:auto 1fr;gap:1px 12px;align-items:baseline}
+.ogp-traction-strip>div>span{grid-column:1/-1;color:#c9a66a;font-size:.53rem;font-weight:850;letter-spacing:.12em}
+.ogp-traction-strip>div>strong{grid-row:2/4;color:#e0bf82;font-size:2rem;line-height:1;letter-spacing:-.06em}
+.ogp-traction-strip>div>b{font-size:.78rem;color:#f5f5ef}
+.ogp-traction-strip>div>small{color:rgba(240,244,237,.58);font-size:.57rem}
+.ogp-traction-strip>p{max-width:245px;margin:0;color:rgba(240,244,237,.56);font-size:.58rem;line-height:1.55}
+.ogp-product-model-note{margin-top:17px;padding-top:13px;border-top:1px solid rgba(255,255,255,.1);color:rgba(233,240,232,.43);font-size:.58rem;line-height:1.6}
+.ogp-footer-tagline{color:#c9a66a}
+.ogp-live-dot{background:#c9a66a;box-shadow:0 0 0 4px rgba(201,166,106,.12);animation:none}
+@media(max-width:760px){.ogp-shell{width:min(100% - 36px,1220px)}.ogp-section{padding:72px 0!important}.ogp-traction-strip{grid-template-columns:1fr 1fr;gap:15px;padding:16px}.ogp-traction-strip>p{grid-column:1/-1;max-width:none;padding-top:10px;border-top:1px solid rgba(255,255,255,.1)}}
+@media(prefers-reduced-motion:reduce){.ogp-site *,.ogp-site *:before,.ogp-site *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
@@ -862,19 +919,19 @@
       <div class="ogp-hero-glow ogp-hero-glow-two"></div>
       <div class="ogp-shell ogp-hero-grid">
         <div class="ogp-hero-copy ogp-reveal is-visible">
-          <div class="ogp-eyebrow"><span class="ogp-live-dot"></span> NIGERIA’S LOCAL ENERGY NETWORK</div>
-          <h1>Let your solar earn.<br><span>Bring down your power cost.</span></h1>
-          <p class="ogp-hero-lede">OffGridPro connects solar owners with nearby homes and businesses. Put eligible daytime surplus to work and earn from energy your home does not need—or find a more affordable local supply option for the power you use.</p>
-          <div class="ogp-hero-value-pair"><div><small>FOR SOLAR OWNERS</small><strong>Earn from eligible surplus.</strong></div><div><small>FOR POWER USERS</small><strong>Access lower-cost local supply.</strong></div></div>
+          <div class="ogp-eyebrow"><span class="ogp-live-dot"></span> DISTRIBUTED ENERGY. INTELLIGENTLY COORDINATED.</div>
+          <h1>Energy, coordinated.<br><span>Value, shared locally.</span></h1>
+          <p class="ogp-hero-lede">OffGridPro connects distributed solar, storage and local electricity demand through one coordinated energy network. GridFlow forecasts what can be committed, protects owner-defined reserves and coordinates energy transactions across individual assets and community-powered infrastructure.</p>
+          <div class="ogp-hero-value-pair"><div><small>SOLAR PRODUCERS</small><strong>Monetise eligible surplus.</strong></div><div><small>POWER USERS</small><strong>Access local energy supply.</strong></div><div><small>COMMUNITY INVESTORS</small><strong>Pool resources for shared capacity.</strong></div></div>
       <div class="ogp-hero-actions">
-            <a class="ogp-button ogp-button-gold" href="/register?role=producer">Put my solar to work <span aria-hidden="true">↗</span></a>
-            <a class="ogp-button ogp-button-glass" href="/register?role=consumer">Find local power <span aria-hidden="true">→</span></a>
+            <a class="ogp-button ogp-button-gold" href="/register?role=producer">Join as a producer <span aria-hidden="true">↗</span></a>
+            <a class="ogp-button ogp-button-glass" href="/register?role=consumer">Find local energy <span aria-hidden="true">→</span></a>
           </div>
-          <div class="ogp-hero-note"><span class="ogp-shield-icon">✓</span><span>Your household comes first. You control how eligible surplus is shared.</span></div>
+          <div class="ogp-hero-note"><span class="ogp-shield-icon">✓</span><span>Your energy. Your rules. Household demand and protected reserves come first.</span></div>
           <div class="ogp-hero-proof">
-            <div><strong>01</strong><span>Know your energy</span></div>
-            <div><strong>02</strong><span>Share on your terms</span></div>
-            <div><strong>03</strong><span>Track what it earns</span></div>
+            <div><strong>01</strong><span>Individual energy assets</span></div>
+            <div><strong>02</strong><span>Community capacity</span></div>
+            <div><strong>03</strong><span>Coordinated local markets</span></div>
           </div>
         </div>
 
@@ -909,9 +966,9 @@
     <section class="ogp-opportunity ogp-section" id="opportunity">
       <div class="ogp-shell">
         <div class="ogp-section-head ogp-reveal">
-          <div class="ogp-eyebrow ogp-eyebrow-dark">THE NATIONAL ENERGY OPPORTUNITY</div>
-          <h2>Solar is growing across Nigeria.<br><span>Local power demand is ready to connect.</span></h2>
-          <p>Homes, businesses and institutions are adding solar generation. At the same time, households and productive businesses need affordable electricity every day. OffGridPro connects these two sides—turning separate systems into neighbourhood energy networks.</p>
+          <div class="ogp-eyebrow ogp-eyebrow-dark">THE DISTRIBUTED ENERGY OPPORTUNITY</div>
+          <h2>Distributed energy is growing.<br><span>Coordination unlocks more of its value.</span></h2>
+          <p>Homes, businesses and institutions already host generation and storage assets, while nearby homes and productive businesses need dependable electricity. OffGridPro coordinates these assets and demand as one local energy network, from individual surplus exchange to shared community infrastructure.</p>
         </div>
         <div class="ogp-reality-grid">
           <article class="ogp-reality-card ogp-reveal">
@@ -925,7 +982,7 @@
           </article>
         </div>
         <div class="ogp-network-starter ogp-reveal">
-          <div class="ogp-network-starter-head"><span class="ogp-capability-tag">THE NETWORK HAS TWO SIDES</span><strong>Solar owners meet nearby power users.</strong><small>Example neighbourhood</small></div>
+          <div class="ogp-network-starter-head"><span class="ogp-capability-tag">LOCAL ENERGY NETWORKS HAVE THREE PARTICIPANTS</span><strong>Individual assets connect with local demand and shared capacity.</strong><small>Illustrative operating model</small></div>
           <div class="ogp-network-sample-grid" aria-label="Illustrative sample participant profiles">
             <article class="ogp-network-sample producer"><span class="sample-avatar">☼</span><div><small>PRODUCER · SAMPLE PROFILE</small><strong>Solar home</strong><span>Surulere · daytime supply</span></div><b>SUPPLY</b></article>
             <article class="ogp-network-sample consumer"><span class="sample-avatar">⌂</span><div><small>CONSUMER · SAMPLE PROFILE</small><strong>Neighbourhood shop</strong><span>Surulere · daytime demand</span></div><b>DEMAND</b></article>
@@ -936,8 +993,13 @@
           </div>
           <div class="ogp-network-starter-foot"><span>SAMPLE PROFILES · ILLUSTRATIVE ONLY</span><a href="/register?role=consumer">Add your side of the network ↗</a></div>
         </div>
+        <div class="ogp-traction-strip ogp-reveal" aria-label="Founder-reported expressions of interest">
+          <div><span>EARLY MARKET SIGNAL · FOUNDER-REPORTED</span><strong>1,000+</strong><b>Prospective buyers</b><small>Expressions of interest · December 2026</small></div>
+          <div><span>EARLY MARKET SIGNAL · FOUNDER-REPORTED</span><strong>20+</strong><b>Prospective suppliers</b><small>Expressions of interest · December 2026</small></div>
+          <p>These are expressions of interest, not active customers, completed transactions or deployed network connections.</p>
+        </div>
         <div class="ogp-evidence-band ogp-reveal">
-          <div class="ogp-evidence-intro"><span class="ogp-eyebrow ogp-eyebrow-dark">THE SCALE OF THE OPPORTUNITY</span><h3>A large power gap. A growing solar base. A local market waiting to connect.</h3><p>The numbers show why making existing generation work harder matters.</p></div>
+          <div class="ogp-evidence-intro"><span class="ogp-eyebrow ogp-eyebrow-dark">THE SCALE OF THE OPPORTUNITY</span><h3>A major access gap. A growing solar base. A significant coordination opportunity.</h3><p>Nigeria’s access challenge and expanding distributed-energy base create room for better use of generation, storage and local demand.</p></div>
           <div class="ogp-evidence-stat"><strong>87.2<span>M</span></strong><p>Nigerians were without electricity access in 2024.</p><a href="https://trackingsdg7.esmap.org/" target="_blank" rel="noopener noreferrer">IEA · World Bank · Tracking SDG 7 ↗</a></div>
           <div class="ogp-evidence-stat"><strong>803<span>MW</span></strong><p>of new solar PV capacity added in Nigeria in 2025.</p><a href="https://new.globalsolarcouncil.org/news/global-solar-council-africa-records-its-fastest-year-of-solar-growth-as-installations-rise-54-year-on-year/" target="_blank" rel="noopener noreferrer">Global Solar Council · 2026 report ↗</a></div><div class="ogp-evidence-stat"><strong>20<span>GW+</span></strong><p>utility-enabled distributed-energy market opportunity over the next decade.</p><a href="https://rmi.org/resources/scaling-utility-enabled-distributed-energy-resources-in-nigeria/" target="_blank" rel="noopener noreferrer">RMI Nigeria roadmap ↗</a></div>
         </div>
@@ -949,7 +1011,7 @@
         </div>
         <p class="ogp-evidence-note">National context: 87.2 million people lacked electricity access in 2024 (Tracking SDG 7, 2026); the Global Solar Council estimates 803 MW of new solar PV additions in Nigeria in 2025; RMI identifies a 20 GW+ utility-enabled distributed-energy opportunity over ten years. DARES figures are programme targets. The 20 GW opportunity includes solar PV, batteries and gas.</p>
         <div class="ogp-scale-card ogp-reveal" id="potential-scale">
-          <div class="ogp-scale-copy"><div class="ogp-eyebrow">A NETWORK THAT MULTIPLIES WHAT ALREADY EXISTS</div><h3>Connected solar adds up.</h3><p>A modest amount of unused power from each solar system becomes significant when thousands of homes and businesses join the same network.</p><div class="ogp-scale-footnote">Explore a potential network scenario. Adjust the numbers to see the daily energy available.</div></div>
+          <div class="ogp-scale-copy"><div class="ogp-eyebrow">A NETWORK THAT MAKES EXISTING CAPACITY GO FURTHER</div><h3>Connected energy assets add up.</h3><p>Individually modest energy contributions become meaningful network capacity when solar owners, storage assets, businesses and communities participate together.</p><div class="ogp-scale-footnote">Explore a potential network scenario. Adjust the numbers to see the daily energy available.</div></div>
           <div class="ogp-scale-controls">
             <label for="ogp-system-count">Participating solar systems <output id="ogp-system-count-label">100,000</output></label>
             <input id="ogp-system-count" type="range" min="10000" max="500000" step="10000" value="100000">
@@ -967,8 +1029,8 @@
     <section class="ogp-how ogp-section" id="how-it-works">
       <div class="ogp-shell">
         <div class="ogp-how-intro ogp-reveal">
-          <div><div class="ogp-eyebrow">FROM YOUR ROOFTOP TO THE NEXT DOOR</div><h2>One solar source.<br><span>One nearby power user.</span></h2></div>
-          <p>OffGridPro connects the people, smart hardware and software behind a local energy transaction—from finding a nearby match to measuring delivery and recording value.</p>
+          <div><div class="ogp-eyebrow">FROM INDIVIDUAL SURPLUS TO COORDINATED LOCAL SUPPLY</div><h2>One connected network.<br><span>Many ways to participate.</span></h2></div>
+          <p>OffGridPro coordinates energy from the source to the designated load. GridFlow forecasts supply and demand, calculates what can be committed, protects reserves, manages allocation and reconciles the measured outcome.</p>
         </div>
         <div class="ogp-flow-frame ogp-reveal">
           <div class="ogp-flow-topline"><span>THE ENERGY PATH</span><span class="ogp-flow-top-note"><i></i> LOCAL ENERGY SHARING FLOW</span></div>
@@ -979,7 +1041,7 @@
             <div class="ogp-flow-connector"><span></span></div>
             <div class="ogp-flow-node ogp-flow-control"><span class="ogp-flow-icon">◈</span><strong>Producer node</strong><small>Measure + authorise</small></div>
             <div class="ogp-flow-connector"><span></span></div>
-            <div class="ogp-flow-node ogp-flow-path"><span class="ogp-flow-icon">⌁</span><strong>Private energy path</strong><small>Approved connection</small></div>
+            <div class="ogp-flow-node ogp-flow-path"><span class="ogp-flow-icon">⌁</span><strong>Authorised transfer path</strong><small>Site-approved topology</small></div>
             <div class="ogp-flow-connector"><span></span></div>
             <div class="ogp-flow-node ogp-flow-control"><span class="ogp-flow-icon">◉</span><strong>Receiver node</strong><small>Meter + control</small></div>
             <div class="ogp-flow-connector"><span></span></div>
@@ -988,10 +1050,10 @@
           <div class="ogp-flow-data"><div class="ogp-flow-data-icon">⌘</div><div><strong>THE DIGITAL COORDINATION LAYER</strong><span>Onboarding · Supply/demand matching · Pricing rules · Usage records · Audit trail · Settlement workflow</span></div><div class="ogp-flow-data-badge">SOFTWARE + CONTROL</div></div>
           <div class="ogp-flow-explain"><span><b>01</b> Qualify supply and demand</span><span><b>02</b> Confirm operating limits</span><span><b>03</b> Authorise and meter transfer</span><span><b>04</b> Record and reconcile</span></div>
         </div>
-        <div class="ogp-how-foot"><span class="ogp-shield-icon">✓</span><p><strong>Designed around home-first energy.</strong> Household demand and owner-defined reserve settings take priority; local protection and engineering controls govern the transfer.</p></div>
+        <div class="ogp-how-foot"><span class="ogp-shield-icon">✓</span><p><strong>Home-first energy is a system rule.</strong> Household demand and owner-defined reserve settings take priority; local protection and engineering controls govern the transfer.</p></div>
         <div class="ogp-panel-direct ogp-reveal">
           <div class="ogp-panel-direct-visual"><img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Men_at_work_on_solar_connection_01.jpg" alt="Technicians working on a solar and inverter installation in a residential house in Onitsha" loading="lazy"><span class="ogp-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Men_at_work_on_solar_connection_01.jpg" target="_blank" rel="noopener noreferrer">Photo: Ngostary2k · CC0</a></span></div>
-          <div class="ogp-panel-direct-copy"><div class="ogp-eyebrow">DAYTIME SOLAR SHARING</div><h3>Turn daytime surplus<br><span>into extra value.</span></h3><p>When your panels produce more than your home needs, OffGridPro helps make that eligible daytime energy available to nearby buyers. Your household needs and reserve come first.</p><ul><li>Earn from eligible unused daytime solar</li><li>Keep control of your home and reserve</li><li>Track metered delivery and earnings</li></ul></div>
+          <div class="ogp-panel-direct-copy"><div class="ogp-eyebrow">DAYTIME SOLAR SHARING</div><h3>Turn daytime surplus<br><span>into extra value.</span></h3><p>When generation exceeds household demand and protected reserve, the Producer Node makes eligible energy available under the owner’s authorised policy. GridFlow coordinates matching and the Receiver Node manages the designated incoming supply.</p><ul><li>Earn from eligible unused daytime solar</li><li>Keep control of your home and reserve</li><li>Track metered delivery and earnings</li></ul></div>
         </div>
       </div>
     </section>
@@ -1001,8 +1063,8 @@
   <div class="ogp-shell">
     <div class="ogp-node-heading">
       <span class="ogp-eyebrow">THE OFFGRIDPRO HARDWARE FAMILY</span>
-      <h2>Meet the <span>OffGridPro Node.</span></h2>
-      <p>Two purpose-built endpoints. One connected local energy system.</p>
+      <h2>Meet the <span>OffGridPro Node family.</span></h2>
+      <p>Producer and Receiver Nodes connect the physical energy path to GridFlow. The cluster gateway sits at the network edge, outside the individual Node.</p>
     </div>
 
     <div class="ogp-node-family-switch" role="tablist" aria-label="Choose a node type">
@@ -1017,7 +1079,7 @@
           <div class="ogp-node-photo-scene" id="ogp-photo-node-photo-scene" aria-label="Interactive OffGridPro node product view">
             <div class="ogp-node-assembled-photo">
               <img id="ogp-photo-node-product-image" src="/static/brand/producer-node-concept.webp" alt="OffGridPro Producer Node industrial design concept" draggable="false">
-              <span class="ogp-node-assembled-badge">ASSEMBLED PRODUCT · CONCEPT DESIGN</span>
+              <span class="ogp-node-assembled-badge">PRODUCER NODE · PRODUCT EXPLORER</span>
             </div>
             <div class="ogp-node-photo-parts" aria-label="Exploded component product photographs">
               <button type="button" class="ogp-node-photo-part part-meter" data-photo-node-part="meter" style="--part-x:-275px;--part-y:-155px;--part-z:130px;--part-r:-4deg;--part-delay:50ms" aria-label="Inspect energy meter">
@@ -1065,7 +1127,7 @@
           <div><span class="ogp-node-flow-icon">⌁</span><p><strong>Network coordination</strong><small>Share readings and control state with the OffGridPro platform.</small></p></div>
         </div>
         <div class="ogp-node-product-mini"><img id="ogp-photo-node-mini-image" src="/static/brand/receiver-node-concept.webp" alt="Receiver Node concept render"><div><span id="ogp-photo-node-mini-label">RECEIVER NODE</span><small>Paired endpoint · coordinated through one platform</small></div></div>
-        <button type="button" class="ogp-node-control ogp-node-control-primary" id="ogp-photo-node-ask-selected" style="margin-top:16px;width:100%">Ask the AI Node Guide ↗</button>
+        <button type="button" class="ogp-node-control ogp-node-control-primary" id="ogp-photo-node-ask-selected" style="margin-top:16px;width:100%">Open Node Guide ↗</button>
         <a class="ogp-node-contact-link" href="tel:+2347040750733">Need a person? Call +234 704 075 0733</a>
       </aside>
     </div>
@@ -1074,13 +1136,13 @@
       <div class="ogp-node-dialog-head"><span id="ogp-photo-node-dialog-number">01 / 07</span><form method="dialog"><button aria-label="Close component details">×</button></form></div>
       <div class="ogp-node-dialog-body">
         <div class="ogp-node-dialog-photo-frame"><span id="ogp-photo-node-dialog-photo-label">PRODUCT REFERENCE</span><img id="ogp-photo-node-dialog-image" src="/static/brand/offgridpro-node-family-concept.webp" alt="Selected component reference photograph"></div>
-        <div class="ogp-node-dialog-copy"><span class="ogp-eyebrow">SELECTED COMPONENT</span><h3 id="ogp-photo-node-dialog-title">Energy meter</h3><div class="ogp-node-dialog-model" id="ogp-photo-node-dialog-model">Reference candidate</div><p id="ogp-photo-node-dialog-description">Component explanation.</p><div class="ogp-node-dialog-role" id="ogp-photo-node-dialog-role">Node-specific role.</div><a id="ogp-photo-node-dialog-photo-credit" href="https://www.eastrongroup.com/" target="_blank" rel="noopener">View product source ↗</a><button type="button" class="ogp-node-control ogp-node-control-primary" id="ogp-photo-node-dialog-ask">Ask AI about this part ↗</button></div>
+        <div class="ogp-node-dialog-copy"><span class="ogp-eyebrow">SELECTED COMPONENT</span><h3 id="ogp-photo-node-dialog-title">Energy meter</h3><div class="ogp-node-dialog-model" id="ogp-photo-node-dialog-model">Reference candidate</div><p id="ogp-photo-node-dialog-description">Component explanation.</p><div class="ogp-node-dialog-role" id="ogp-photo-node-dialog-role">Node-specific role.</div><a id="ogp-photo-node-dialog-photo-credit" href="https://www.eastrongroup.com/" target="_blank" rel="noopener">View product source ↗</a><button type="button" class="ogp-node-control ogp-node-control-primary" id="ogp-photo-node-dialog-ask">Ask about this component ↗</button></div>
       </div>
     </dialog>
 
     <div class="ogp-node-ai-panel" id="ogp-photo-node-ai-panel">
-      <div><span class="ogp-eyebrow">OFFGRIDPRO AI GUIDE</span><h3>Understand the part. Understand the system.</h3><p>Ask how a component works, what it communicates with, or how the Producer and Receiver Nodes work together.</p></div>
-      <form id="ogp-photo-node-ai-form-photo"><input id="ogp-photo-node-ai-question-photo" type="text" maxlength="800" placeholder="Ask about the selected component or node…" required><button type="submit" id="ogp-photo-node-ai-submit-photo">Ask AI ↗</button></form>
+      <div><span class="ogp-eyebrow">OFFGRIDPRO NODE GUIDE</span><h3>Understand the part. Understand the system.</h3><p>Ask how a component works, what it communicates with, or how the Producer and Receiver Nodes work together.</p></div>
+      <form id="ogp-photo-node-ai-form-photo"><input id="ogp-photo-node-ai-question-photo" type="text" maxlength="800" placeholder="Ask about the selected component or node…" required><button type="submit" id="ogp-photo-node-ai-submit-photo">Ask Node Guide ↗</button></form>
       <div class="ogp-node-ai-answer" id="ogp-photo-node-ai-answer-photo" aria-live="polite">Choose a component in the exploded view, or ask a question about the complete node family.</div>
     </div>
     <p class="ogp-node-reference-note">Product imagery identifies real reference components for the design study. Final model selection, electrical ratings, enclosure design and production BOM are determined through engineering validation.</p>
@@ -1118,75 +1180,76 @@
     <!-- PLATFORM SHOWCASE -->
     <section class="ogp-platform ogp-section" id="platform">
       <div class="ogp-shell">
-        <div class="ogp-section-head ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">MORE THAN A NODE</div><h2>The intelligence behind <span>every unit of energy.</span></h2><p>Assess your setup, forecast available energy, automate your preferences and see the value flowing through your local network.</p></div>
+        <div class="ogp-section-head ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">MORE THAN A NODE</div><h2>The intelligence behind <span>every energy commitment.</span></h2><p>GridFlow turns uncertain generation and demand into bounded commitments: forecast, calculate the Tradable Energy Envelope, reserve, match, dispatch, monitor, verify and reconcile.</p></div>
         <div class="ogp-beta-strip ogp-reveal"><div class="ogp-beta-title"><span class="ogp-beta-dot"></span><div><strong>THE OFFGRIDPRO PLATFORM</strong><small>One place for solar owners, power users and cluster partners</small></div></div><div class="ogp-beta-pills"><span>Energy profiles</span><span>Participant discovery</span><span>Pricing workflows</span><span>Transaction history</span></div><span class="ogp-beta-note">A connected product experience from onboarding to energy value</span></div>
         <div class="ogp-platform-grid">
-          <article class="ogp-platform-card ogp-ai-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">AI ENERGY ENGINEER</span><h3>Know what your system can do.</h3><p>Get guided through your panels, inverter, batteries and appliances—and understand what your setup can comfortably power.</p><ul><li>Step-by-step solar and inverter assessment</li><li>Appliance compatibility and runtime estimates</li><li>Camera-assisted equipment reading and issue guidance</li></ul></div><div class="ogp-ai-ui"><div class="ogp-ui-top"><span class="ogp-ui-avatar">OG</span><div><strong>OffGridPro Energy Engineer</strong><small>AI energy assistant</small></div><span class="ogp-ui-dots">•••</span></div><div class="ogp-chat-message">Let's understand your setup first. What inverter brand are you using?</div><div class="ogp-chat-options"><span>Growatt</span><span>Felicity</span><span>Huawei</span></div><div class="ogp-chat-input">Ask about your setup <b>↑</b></div><div class="ogp-ui-footnote">YOUR AI ENERGY ENGINEER</div></div></article>
-          <article class="ogp-platform-card ogp-forecast-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">PREDICTIVE ENERGY INTELLIGENCE</span><h3>See your solar outlook before the day begins.</h3><p>Weather and system data help estimate generation, usable surplus and the earning potential of the day ahead.</p></div><div class="ogp-weather-ui"><div class="ogp-weather-head"><span>DAILY ENERGY OUTLOOK</span><span class="ogp-demo-pill">DAY AHEAD</span></div><div class="ogp-weather-main"><div><strong>Sunny intervals</strong><small>Solar generation outlook</small></div><span class="ogp-weather-sun">☀</span></div><div class="ogp-weather-bars"><span style="height:26%"></span><span style="height:40%"></span><span style="height:62%"></span><span style="height:86%"></span><span style="height:94%"></span><span style="height:76%"></span><span style="height:51%"></span><span style="height:29%"></span></div><div class="ogp-weather-times"><span>7am</span><span>10am</span><span>1pm</span><span>4pm</span><span>6pm</span></div><div class="ogp-forecast-result"><span>Potential surplus</span><strong>Matched to your system</strong></div><div class="ogp-ui-footnote">WEATHER-AWARE ENERGY OUTLOOK</div></div></article>
-          <article class="ogp-platform-card ogp-ledger-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">PROTECTED TRANSACTIONS</span><h3>Every unit has a record.</h3><p>Source and receiver records bring metered delivery, agreed pricing and settlement progress into one clear transaction history.</p></div><div class="ogp-ledger-ui"><div class="ogp-ledger-title"><span>ENERGY TRANSACTION</span><span class="ogp-demo-pill">TRANSACTION FLOW</span></div><div class="ogp-ledger-route"><span class="ogp-ledger-avatar">P</span><div><strong>Solar producer</strong><small>Verified source record</small></div><span class="ogp-ledger-arrow">→</span><span class="ogp-ledger-avatar ogp-ledger-avatar-gold">C</span><div><strong>Consumer</strong><small>Receiver-side record</small></div></div><div class="ogp-ledger-line"><span>Energy delivered</span><b>Metered kWh</b></div><div class="ogp-ledger-line"><span>Agreed price</span><b>Transaction rate</b></div><div class="ogp-ledger-line"><span>Settlement</span><b class="ogp-settlement-status">Settlement workflow</b></div><div class="ogp-ui-footnote">METERED ENERGY · CLEAR SETTLEMENT RECORDS</div></div></article>
-          <article class="ogp-platform-card ogp-value-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">ENERGY VALUE DASHBOARD</span><h3>See what your energy is worth.</h3><p>Producers follow earnings from eligible surplus. Consumers follow energy use and spending. Both sides can see the value created by each connection.</p></div><div class="ogp-value-ui"><div class="ogp-value-tabs"><span class="active">Producer value</span><span>Consumer savings</span></div><div class="ogp-value-head"><div><small>YOUR ENERGY PERFORMANCE</small><strong>₦ — — —</strong></div><span class="ogp-chart-trend">↗</span></div><svg class="ogp-value-chart" viewBox="0 0 340 96" preserveAspectRatio="none" aria-label="Illustrative rising value trend"><defs><linearGradient id="ogpChartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#58C78B" stop-opacity=".3"/><stop offset="1" stop-color="#58C78B" stop-opacity="0"/></linearGradient></defs><path d="M0 83 C27 76 38 65 59 70 S91 50 112 58 S145 44 164 52 S197 20 216 31 S246 23 266 27 S303 9 340 7 L340 96 L0 96Z" fill="url(#ogpChartFill)"/><path d="M0 83 C27 76 38 65 59 70 S91 50 112 58 S145 44 164 52 S197 20 216 31 S246 23 266 27 S303 9 340 7" fill="none" stroke="#63D39B" stroke-width="3" stroke-linecap="round"/></svg><div class="ogp-value-foot"><span>Producer earnings</span><span>Consumer savings</span><span>Investment progress</span></div><div class="ogp-ui-footnote">PRODUCER EARNINGS · CONSUMER SAVINGS · SOLAR VALUE</div></div></article>
+          <article class="ogp-platform-card ogp-ai-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">SYSTEM ASSESSMENT</span><h3>Understand each energy system before it joins.</h3><p>Build a usable profile of panels, inverter, storage, loads and operating limits. GridFlow uses the profile to assess available energy and respect the constraints of each installation.</p><ul><li>Solar, inverter and storage profiling</li><li>Load compatibility and runtime estimates</li><li>Equipment identification and guided diagnostics</li></ul></div><div class="ogp-ai-ui"><div class="ogp-ui-top"><span class="ogp-ui-avatar">OG</span><div><strong>OffGridPro System Guide</strong><small>System assessment guide</small></div><span class="ogp-ui-dots">•••</span></div><div class="ogp-chat-message">Let's map your energy system. Which inverter and battery setup do you use?</div><div class="ogp-chat-options"><span>Growatt</span><span>Felicity</span><span>Huawei</span></div><div class="ogp-chat-input">Ask about your setup <b>↑</b></div><div class="ogp-ui-footnote">YOUR SYSTEM ASSESSMENT</div></div></article>
+          <article class="ogp-platform-card ogp-forecast-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">GRIDFLOW · SUPPLY AND DEMAND FORECASTING</span><h3>Forecast what can be committed, not only what can be generated.</h3><p>GridFlow combines generation outlooks, demand patterns, battery state, reserve settings and site limits to calculate a risk-adjusted Tradable Energy Envelope.</p></div><div class="ogp-weather-ui"><div class="ogp-weather-head"><span>DAILY ENERGY OUTLOOK</span><span class="ogp-demo-pill">DAY AHEAD</span></div><div class="ogp-weather-main"><div><strong>Sunny intervals</strong><small>Solar generation outlook</small></div><span class="ogp-weather-sun">☀</span></div><div class="ogp-weather-bars"><span style="height:26%"></span><span style="height:40%"></span><span style="height:62%"></span><span style="height:86%"></span><span style="height:94%"></span><span style="height:76%"></span><span style="height:51%"></span><span style="height:29%"></span></div><div class="ogp-weather-times"><span>7am</span><span>10am</span><span>1pm</span><span>4pm</span><span>6pm</span></div><div class="ogp-forecast-result"><span>Potential surplus</span><strong>Matched to your system</strong></div><div class="ogp-ui-footnote">WEATHER-AWARE ENERGY OUTLOOK</div></div></article>
+          <article class="ogp-platform-card ogp-ledger-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">PROTECTED TRANSACTIONS</span><h3>Close the loop on every energy transaction.</h3><p>Each transaction follows its authorised offer, operating limits, dispatch record, measured delivery, exceptions and settlement reconciliation. The record reflects delivered energy, not merely a command.</p></div><div class="ogp-ledger-ui"><div class="ogp-ledger-title"><span>ENERGY TRANSACTION</span><span class="ogp-demo-pill">TRANSACTION FLOW</span></div><div class="ogp-ledger-route"><span class="ogp-ledger-avatar">P</span><div><strong>Solar producer</strong><small>Verified source record</small></div><span class="ogp-ledger-arrow">→</span><span class="ogp-ledger-avatar ogp-ledger-avatar-gold">C</span><div><strong>Consumer</strong><small>Receiver-side record</small></div></div><div class="ogp-ledger-line"><span>Energy delivered</span><b>Metered kWh</b></div><div class="ogp-ledger-line"><span>Agreed price</span><b>Transaction rate</b></div><div class="ogp-ledger-line"><span>Settlement</span><b class="ogp-settlement-status">Settlement workflow</b></div><div class="ogp-ui-footnote">DELIVERY RECORD · EXCEPTION HANDLING · RECONCILIATION</div></div></article>
+          <article class="ogp-platform-card ogp-value-card ogp-reveal"><div class="ogp-platform-card-copy"><span class="ogp-capability-tag">ENERGY VALUE DASHBOARD</span><h3>See the value created across the network.</h3><p>Producers track eligible supply and earnings. Consumers track energy use and cost. Community participants follow shared asset utilisation and the returns defined by their investment and operating agreement.</p></div><div class="ogp-value-ui"><div class="ogp-value-tabs"><span class="active">Producer value</span><span>Consumer savings</span></div><div class="ogp-value-head"><div><small>YOUR ENERGY PERFORMANCE</small><strong>₦ — — —</strong></div><span class="ogp-chart-trend">↗</span></div><svg class="ogp-value-chart" viewBox="0 0 340 96" preserveAspectRatio="none" aria-label="Illustrative rising value trend"><defs><linearGradient id="ogpChartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#58C78B" stop-opacity=".3"/><stop offset="1" stop-color="#58C78B" stop-opacity="0"/></linearGradient></defs><path d="M0 83 C27 76 38 65 59 70 S91 50 112 58 S145 44 164 52 S197 20 216 31 S246 23 266 27 S303 9 340 7 L340 96 L0 96Z" fill="url(#ogpChartFill)"/><path d="M0 83 C27 76 38 65 59 70 S91 50 112 58 S145 44 164 52 S197 20 216 31 S246 23 266 27 S303 9 340 7" fill="none" stroke="#63D39B" stroke-width="3" stroke-linecap="round"/></svg><div class="ogp-value-foot"><span>Producer earnings</span><span>Consumer savings</span><span>Investment progress</span></div><div class="ogp-ui-footnote">PRODUCER EARNINGS · CONSUMER SAVINGS · SOLAR VALUE</div></div></article>
         </div>
-        <div class="ogp-platform-cta ogp-reveal"><div><strong>Energy intelligence for every side of the network.</strong><span>Understand your setup, find your place in the network and track the value you create.</span></div><a class="ogp-button ogp-button-dark" href="/register?role=consumer">Get started <span>↗</span></a></div>
+        <div class="ogp-platform-cta ogp-reveal"><div><strong>One operating record, from the energy asset to the buyer.</strong><span>Coordinate supply, demand, operating limits and transaction value across one local network.</span></div><a class="ogp-button ogp-button-dark" href="/register?role=consumer">Get started <span>↗</span></a></div>
       </div>
     </section>
 <!-- PARTICIPATION / PRICING -->
     <section class="ogp-pricing ogp-section" id="pricing">
       <div class="ogp-shell">
-        <div class="ogp-section-head ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">CHOOSE HOW YOU CONNECT</div><h2>One network. <span>Three ways to participate.</span></h2><p>Own solar, need lower-cost daytime power or manage a compound? Start with the path that fits you.</p></div>
+        <div class="ogp-section-head ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">CHOOSE HOW YOU CONNECT</div><h2>One network. <span>Three ways to build value.</span></h2><p>Earn from eligible surplus, access local supply or organise shared generation and storage with your community.</p></div>
         <div class="ogp-pricing-grid ogp-tier-grid">
           <article class="ogp-pricing-card ogp-tier-card ogp-reveal"><div class="ogp-tier-top"><div class="ogp-pricing-icon">☼</div><span class="ogp-tier-label gold-tier">GOLD PRODUCER</span></div><span class="ogp-capability-tag">GOLD PRODUCER</span><h3>Turn unused solar into extra income.</h3><p>For solar owners with strong daytime generation and surplus that can serve nearby homes and businesses.</p><ul><li>Platform-supported node pathway for eligible systems</li><li>Home-first sharing preferences and protected reserve</li><li>Producer earnings and solar investment tracking</li></ul><a href="/register?role=producer&amp;tier=gold" class="ogp-text-link">Check producer eligibility <span>→</span></a></article>
           <article class="ogp-pricing-card ogp-tier-card ogp-tier-featured ogp-reveal"><div class="ogp-tier-top"><div class="ogp-pricing-icon">◈</div><span class="ogp-tier-label silver-tier">SILVER PRODUCER</span></div><span class="ogp-capability-tag">SILVER PRODUCER</span><h3>Start sharing as your capacity grows.</h3><p>For solar owners building capacity who want a practical route into local energy sharing.</p><ul><li>Cost-sharing and staged participation pathways</li><li>Assessment matched to actual energy availability</li><li>A clear route as system capacity grows</li></ul><a href="/register?role=producer&amp;tier=silver" class="ogp-text-link">Discuss shared-cost access <span>→</span></a></article>
           <article class="ogp-pricing-card ogp-tier-card ogp-reveal"><div class="ogp-tier-top"><div class="ogp-pricing-icon">⌂</div><span class="ogp-tier-label bronze-tier">BRONZE CONSUMER</span></div><span class="ogp-capability-tag">BRONZE CONSUMER</span><h3>Find a lower-cost daytime supply.</h3><p>For homes and businesses looking for another way to power daily life and work—without buying a full solar system.</p><ul><li>Consumer-side connection and energy metering</li><li>Clear usage and transaction records</li><li>Consumption, spending and savings tracking</li></ul><a href="/register?role=consumer&amp;tier=bronze" class="ogp-text-link">Join as a consumer <span>→</span></a></article>
         </div>
-        <div class="ogp-cluster-partner"><div><span class="ogp-capability-tag">ESTATES · COMPOUNDS · ASSOCIATIONS</span><strong>Connect your whole compound.</strong><p>Bring solar owners and power users together. We assess the site and map the best route to a local network.</p></div><a class="ogp-button ogp-button-dark" href="mailto:victornwaruwe@gmail.com?subject=OffGridPro%20cluster%20enquiry">Discuss a cluster <span>↗</span></a></div>
-        <div class="ogp-rate-framework ogp-reveal"><div><span class="ogp-capability-tag">CLEAR ENERGY ECONOMICS</span><h3>Your rate follows your local deal.</h3><p>Grid tariff band, supply type, producer tier, cluster conditions and any storage premium are reflected in the terms shown before a transaction. No one-size-fits-all discount.</p></div><div class="ogp-rate-signals"><span>DisCo benchmark</span><b>Compared locally</b><span>OffGridPro supply rate</span><b>Matched to the offer</b><span>Producer earnings</span><b>Based on the agreed split</b></div></div>
-        <p class="ogp-pricing-note">Gold, Silver and Bronze pathways match different levels of solar capacity and power demand. Pricing rules are configurable by participant tier, cluster and energy mode; final rates and revenue splits will be published after commercial validation.</p>
+        <div class="ogp-cluster-partner"><div><span class="ogp-capability-tag">COMMUNITY ENERGY INVESTMENT · ESTATES · COOPERATIVES</span><strong>Pool capacity. Build a local energy business.</strong><p>Residents, solar owners, asset hosts and local investors pool suitable capital, existing assets or sites for shared generation and storage. OffGridPro coordinates participation, energy allocation, pricing and transaction records; returns follow the agreed ownership and operating structure.</p></div><a class="ogp-button ogp-button-dark" href="mailto:victornwaruwe@gmail.com?subject=OffGridPro%20cluster%20enquiry">Discuss a community project <span>↗</span></a></div>
+        <div class="ogp-rate-framework ogp-reveal"><div><span class="ogp-capability-tag">CLEAR ENERGY ECONOMICS</span><h3>Local energy economics, transparently structured.</h3><p>Each local offer reflects the energy mode, participant terms, site conditions, benchmark tariff and agreed allocation of transaction value. Buyers review the full quote before confirming.</p></div><div class="ogp-rate-signals"><span>DisCo benchmark</span><b>Compared locally</b><span>OffGridPro supply rate</span><b>Matched to the offer</b><span>Producer earnings</span><b>Based on the agreed split</b></div></div>
+        <p class="ogp-pricing-note">Gold, Silver and Bronze pathways match different levels of solar capacity and power demand. Active pricing profiles define local rates, energy modes, fees and revenue allocation before a buyer confirms a transaction.</p>
       </div>
     </section>
 
     <!-- TRUST -->
     <section class="ogp-trust ogp-section" id="trust">
       <div class="ogp-shell ogp-trust-grid">
-        <div class="ogp-trust-copy ogp-reveal"><div class="ogp-eyebrow">BUILT AROUND TRUST</div><h2>Your energy. Your limits. A clearer record.</h2><p>Smart nodes and software coordinate local energy around home-first preferences, clear metering and site-specific engineering.</p><a href="#faq" class="ogp-button ogp-button-glass">Read common questions <span>→</span></a></div>
+        <div class="ogp-trust-copy ogp-reveal"><div class="ogp-eyebrow">BUILT AROUND TRUST</div><h2>Autonomy within clear operating limits.</h2><p>GridFlow coordinates forecasts and commercial commitments. Local node controls enforce authorised operating limits; independent electrical protection remains responsible for safety.</p><a href="#faq" class="ogp-button ogp-button-glass">Read common questions <span>→</span></a></div>
         <div class="ogp-trust-points ogp-reveal"><div><span class="ogp-trust-symbol">⌁</span><p><strong>One shared energy record</strong><small>Producer and receiver records support transparent measurement.</small></p></div><div><span class="ogp-trust-symbol">◈</span><p><strong>Protection built into the connection</strong><small>Local controls and engineering safeguards support reliable operation.</small></p></div><div><span class="ogp-trust-symbol">⌂</span><p><strong>Your home comes first</strong><small>Owner preferences and protected reserves guide eligible sharing.</small></p></div><div><span class="ogp-trust-symbol">✓</span><p><strong>Designed for each site</strong><small>Technical assessment and site permissions shape the right deployment.</small></p></div></div>
       </div>
     </section>
 
-    <!-- FUTURE RESEARCH -->
-    <section class="ogp-frontier ogp-section" id="frontier">
-      <div class="ogp-shell ogp-frontier-card ogp-reveal">
+    <!-- COMMUNITY ENERGY / SHARED ASSET MODEL -->
+    <section class="ogp-frontier ogp-section" id="community-energy">
+      <div class="ogp-shell ogp-frontier-card ogp-reveal ogp-community-investment">
         <div class="ogp-frontier-art" aria-hidden="true"><div class="ogp-frontier-orbit orbit-one"></div><div class="ogp-frontier-orbit orbit-two"></div><div class="ogp-frontier-orbit orbit-three"></div><span class="ogp-frontier-core">OG</span><span class="ogp-frontier-pulse pulse-one"></span><span class="ogp-frontier-pulse pulse-two"></span><span class="ogp-frontier-pulse pulse-three"></span></div>
-        <div class="ogp-frontier-copy"><span class="ogp-capability-tag">AIRBRIDGE · FUTURE TECHNOLOGY</span><h2>Beyond the cable: the next frontier.</h2><p>OffGridPro AirBridge is a future research direction exploring spatial wireless power transfer and new ways to connect energy sources with receivers.</p><div class="ogp-frontier-tags"><span>Wireless transmission</span><span>Receiver technology</span><span>Efficiency & safety</span></div><span class="ogp-frontier-status">AIRBRIDGE · THE NEXT FRONTIER IN ENERGY TRANSFER</span></div>
+        <div class="ogp-frontier-copy"><span class="ogp-capability-tag">COMMUNITY GENERATION · SHARED STORAGE</span><h2>Energy infrastructure can be a shared asset.</h2><p>Residents, solar owners, cooperatives and local investors pool suitable capital, sites or existing assets to build shared generation and storage. OffGridPro coordinates participation, local allocation and transaction records; ownership, operating costs and returns follow clear agreements.</p><div class="ogp-frontier-tags"><span>Pool capital and capacity</span><span>Use shared infrastructure</span><span>Allocate value transparently</span></div><a class="ogp-button ogp-button-dark" href="mailto:victornwaruwe@gmail.com?subject=OffGridPro%20community%20energy%20project">Discuss a community energy project <span>↗</span></a></div>
       </div>
     </section>
 
     <!-- FAQ -->
     <section class="ogp-faq ogp-section" id="faq">
       <div class="ogp-shell ogp-faq-layout">
-        <div class="ogp-faq-intro ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">GOOD QUESTIONS</div><h2>Energy sharing, made clear.</h2><p>Everything you need to understand about joining, earning, accessing local power and bringing OffGridPro to your community.</p><a class="ogp-text-link" href="mailto:victornwaruwe@gmail.com">Ask us something else <span>→</span></a></div>
+        <div class="ogp-faq-intro ogp-reveal"><div class="ogp-eyebrow ogp-eyebrow-dark">GOOD QUESTIONS</div><h2>Local energy, made understandable.</h2><p>Everything you need to understand about joining, earning, accessing local power and bringing OffGridPro to your community.</p><a class="ogp-text-link" href="mailto:victornwaruwe@gmail.com">Ask us something else <span>→</span></a></div>
         <div class="ogp-faq-list ogp-reveal">
-          <details><summary>Can I earn from solar power I do not use?</summary><p>Yes. OffGridPro is designed to match eligible daytime surplus with nearby demand. Your home and the reserve limits you set come first; delivered energy is measured and recorded.</p></details>
+          <details><summary>How does eligible solar surplus become a sale?</summary><p>The producer sets a selling policy and protected reserve. GridFlow estimates the energy that can be committed, matches it with eligible local demand and coordinates the transaction within approved site and electrical limits.</p></details>
           <details><summary>Can I get power at a lower price?</summary><p>That is the consumer side of the network: connect with eligible local solar supply through clear cluster pricing. Register as a power user so demand in your area is visible.</p></details>
-          <details><summary>Is power available after sunset?</summary><p>The core sharing pathway follows daytime solar generation. Battery-backed producer supply and consumer-owned storage are additional flexibility paths, with their own energy terms.</p></details>
+          <details><summary>Can the network coordinate battery-backed supply?</summary><p>Yes. Where the site design, battery condition, reserve policy and commercial terms permit it, GridFlow coordinates battery-backed supply under a separate operating and compensation rule.</p></details>
           <details><summary>Will OffGridPro use my battery to sell energy?</summary><p>Your home comes first. Sharing is guided by your household demand and the reserve limits you approve. Battery-backed supply is a separate, opt-in pathway.</p></details>
-          <details><summary>Will my existing compound wiring work?</summary><p>Every compound is different. OffGridPro’s site-assessment process looks at the available electrical path, source and receiver requirements, protection and permissions before a connection is designed.</p></details>
+          <details><summary>Will my existing compound wiring work?</summary><p>Every compound is different. OffGridPro’s site-assessment process looks at the available electrical path, source and receiver requirements, protection and permissions before a connection is approved.</p></details>
           <details><summary>Do consumers need to own solar panels?</summary><p>No. Consumers are the demand side of the network. They need to meet the relevant load, connection and cluster eligibility conditions.</p></details>
-          <details><summary>How are energy transactions protected?</summary><p>OffGridPro brings metered delivery, clear pricing, aligned producer and receiver records, defined settlement conditions and licensed payment-provider processing into one transparent transaction journey.</p></details>
-          <details><summary>Do I have to find buyers every day?</summary><p>No daily buyer-hunting. Set your sharing preferences and let Auto-Surplus coordinate eligible matches within your limits. You keep visibility and the ability to pause sharing.</p></details>
-          <details><summary>Is every solar installation eligible?</summary><p>Solar systems are assessed on their generation profile, inverter and electrical setup, household needs and the local demand they can serve. The AI Energy Engineer helps with the first assessment, with technical review where needed.</p></details>
+          <details><summary>How are energy transactions measured and reconciled?</summary><p>The transaction model ties the agreed quote to source and receiver measurement, delivery exceptions and a settlement record. Local electrical protection remains independent of software optimisation; payment settlement uses an authorised provider.</p></details>
+          <details><summary>Do producers need to find buyers for every transaction?</summary><p>No. Producers define standing selling rules and preferences. GridFlow coordinates eligible matches within those limits, while the producer retains visibility and the ability to pause or change the policy.</p></details>
+          <details><summary>Is every solar installation eligible?</summary><p>Solar systems are assessed on their generation profile, inverter and electrical setup, household needs and the local demand they can serve. The System Assessment Guide supports the first profile, with technical review where needed.</p></details>
         </div>
       </div>
     </section>
 
     <!-- CONTACT CTA -->
     <section class="ogp-contact ogp-section" id="contact">
-      <div class="ogp-shell"><div class="ogp-contact-panel ogp-reveal"><div class="ogp-contact-glow"></div><div class="ogp-contact-copy"><div class="ogp-eyebrow">YOUR NEIGHBOURHOOD CAN BE NEXT</div><h2>Put your solar or power needs on the map.</h2><p>Register as a solar owner, find a local power option or bring your estate, market or business community into the network.</p><div class="ogp-contact-actions"><a href="/register?role=consumer" class="ogp-button ogp-button-gold">Find my place in the network <span>↗</span></a><a href="mailto:victornwaruwe@gmail.com?subject=OffGridPro%20pilot%20enquiry" class="ogp-button ogp-button-glass">Talk about a pilot <span>→</span></a></div></div><div class="ogp-contact-side"><span class="ogp-contact-mark">OG</span><span>ENERGY WITHOUT BOUNDARIES.</span><small>Local energy. Intelligent coordination. Transparent value.</small></div></div></div>
+      <div class="ogp-shell"><div class="ogp-contact-panel ogp-reveal"><div class="ogp-contact-glow"></div><div class="ogp-contact-copy"><div class="ogp-eyebrow">YOUR NEIGHBOURHOOD CAN BE NEXT</div><h2>Connect your energy assets, demand or community.</h2><p>Join as a solar producer or power user, or bring an estate, market, cooperative or community investment group into a coordinated local energy network.</p><div class="ogp-contact-actions"><a href="/register?role=consumer" class="ogp-button ogp-button-gold">Find my place in the network <span>↗</span></a><a href="mailto:victornwaruwe@gmail.com?subject=OffGridPro%20pilot%20enquiry" class="ogp-button ogp-button-glass">Talk about a pilot <span>→</span></a></div></div><div class="ogp-contact-side"><span class="ogp-contact-mark">OG</span><span>LOCAL ENERGY. INTELLIGENTLY COORDINATED.</span><small>Local energy. Intelligent coordination. Transparent value.</small></div></div></div>
     </section>
   </main>
 
   <footer class="ogp-footer">
     <div class="ogp-shell">
-      <div class="ogp-footer-main"><div class="ogp-footer-brand"><a class="ogp-brand" href="#top"><img src="/static/brand/offgridpro-emblem.webp" alt="" class="ogp-brand-mark" onerror="this.style.display='none'"><span class="ogp-brand-name">OffGrid<span>Pro</span></span></a><p>Helping solar owners earn from eligible surplus and helping local power users find better options.</p><span class="ogp-footer-tagline">ENERGY WITHOUT BOUNDARIES.</span></div><div class="ogp-footer-col"><strong>Explore</strong><a href="#platform">Platform</a><a href="#how-it-works">How it works</a><a href="#inside-node">Inside the Node</a><a href="#network-map">Live network map</a><a href="#pricing">Participation</a></div><div class="ogp-footer-col"><strong>Support</strong><a href="#faq">FAQ</a><a href="mailto:victornwaruwe@gmail.com">Contact</a><a href="/login">Sign in</a><a href="/register?role=consumer">Get started</a></div><div class="ogp-footer-col"><strong>Follow</strong><a href="https://github.com/Vicgrace01/offgridpro" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/victor-nwaruwe-3ba104432/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:victornwaruwe@gmail.com">Email ↗</a></div></div>
+      <div class="ogp-footer-main"><div class="ogp-footer-brand"><a class="ogp-brand" href="#top"><img src="/static/brand/offgridpro-emblem.webp" alt="" class="ogp-brand-mark" onerror="this.style.display='none'"><span class="ogp-brand-name">OffGrid<span>Pro</span></span></a><p>OffGridPro coordinates distributed generation, storage and local demand through intelligent software, edge hardware and transparent energy transactions.</p><span class="ogp-footer-tagline">LOCAL ENERGY. INTELLIGENTLY COORDINATED.</span></div><div class="ogp-footer-col"><strong>Explore</strong><a href="#platform">Platform</a><a href="#how-it-works">How it works</a><a href="#inside-node">Inside the Node</a><a href="#network-map">Live network map</a><a href="#pricing">Participation</a></div><div class="ogp-footer-col"><strong>Support</strong><a href="#faq">FAQ</a><a href="mailto:victornwaruwe@gmail.com">Contact</a><a href="/login">Sign in</a><a href="/register?role=consumer">Get started</a></div><div class="ogp-footer-col"><strong>Follow</strong><a href="https://github.com/Vicgrace01/offgridpro" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/victor-nwaruwe-3ba104432/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:victornwaruwe@gmail.com">Email ↗</a></div></div>
+      <div class="ogp-product-model-note">Product model: risk-constrained energy coordination across distributed assets. Physical node topology, electrical safety validation, metered delivery integration and regulated settlement follow site-specific engineering and approvals.</div>
       <div class="ogp-footer-bottom"><span>© 2026 OffGridPro. All rights reserved.</span><span>Built for connected local energy.</span></div>
       <div class="ogp-image-credits ogp-component-image-credits"><strong>Hardware reference photos:</strong> <a href="https://commons.wikimedia.org/wiki/File:Energy_meters.jpg" target="_blank" rel="noopener noreferrer">Acrel electric — Energy meters</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:ESP32_Espressif_ESP-WROOM-32_Dev_Board.jpg" target="_blank" rel="noopener noreferrer">Ubahnverleih — ESP32 development board</a> (CC0); <a href="https://commons.wikimedia.org/wiki/File:Contactor_NCH8-63.JPG" target="_blank" rel="noopener noreferrer">Dmitry G — Contactor</a> (Public Domain); <a href="https://commons.wikimedia.org/wiki/File:RCCB_and_Miniature_Circuit_Breaker..jpg" target="_blank" rel="noopener noreferrer">Balurbala — RCCB and circuit breakers</a> (CC BY-SA 3.0); <a href="https://commons.wikimedia.org/wiki/File:24V_DC_power_supply_din_mount_1A.jpg" target="_blank" rel="noopener noreferrer">Mithilrkadam — DIN-rail power supply</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:LoRa_Module_with_antenna_and_SPI_wires_attached.jpg" target="_blank" rel="noopener noreferrer">Cnd — LoRa module and antenna</a> (CC0); <a href="https://commons.wikimedia.org/wiki/File:Screw-type_terminal_block,_10mm_spacing_01.jpg" target="_blank" rel="noopener noreferrer">Retired electrician — Terminal block</a> (CC0). These are representative hardware references, not a declaration of final selected parts.</div>
       <div class="ogp-image-credits"><strong>Photography credits:</strong> <a href="https://commons.wikimedia.org/wiki/File:Solar_Pannel_Installer.jpg" target="_blank" rel="noopener noreferrer">ManLuk23 — Solar Pannel Installer</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Solar_photovoltaic_panels_in_Irawo,_Atisbo,_Oyo_State,_Nigeria.jpg" target="_blank" rel="noopener noreferrer">NigerianScribe — Solar photovoltaic panels in Irawo, Oyo State</a> (CC0); <a href="https://commons.wikimedia.org/wiki/File:Market_place.jpg" target="_blank" rel="noopener noreferrer">Prowessonovo — Idumota Market, Lagos</a> (CC BY-SA 4.0); <a href="https://commons.wikimedia.org/wiki/File:Men_at_work_on_solar_connection_01.jpg" target="_blank" rel="noopener noreferrer">Ngostary2k — Residential solar connection in Onitsha</a> (CC0). <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>.</div>
@@ -1689,16 +1752,16 @@
       });
       const contentType = response.headers.get('content-type') || '';
       if (response.status === 401 || response.redirected || !contentType.includes('application/json')) {
-        if (aiAnswer) aiAnswer.innerHTML = 'Sign in to ask the AI Node Guide. <a href="/register">Create an OffGridPro account ↗</a>.';
+        if (aiAnswer) aiAnswer.innerHTML = 'Sign in to ask the Node Guide. <a href="/register">Create an OffGridPro account ↗</a>.';
         return;
       }
       const data = await response.json();
-      if (!response.ok) throw new Error(data.error || 'The AI Node Guide is unavailable.');
+      if (!response.ok) throw new Error(data.error || 'The Node Guide is unavailable.');
       if (aiAnswer) aiAnswer.textContent = data.response || 'No explanation was returned.';
     } catch (error) {
-      if (aiAnswer) aiAnswer.textContent = error.message || 'Unable to reach the AI Node Guide. Please try again or contact the team.';
+      if (aiAnswer) aiAnswer.textContent = error.message || 'Unable to reach the Node Guide. Please try again or contact the team.';
     } finally {
-      aiSubmit.disabled = false; aiSubmit.textContent = 'Ask AI ↗';
+      aiSubmit.disabled = false; aiSubmit.textContent = 'Ask Node Guide ↗';
     }
   });
 
