@@ -1,34 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register · OffGridPro</title>
-    <style>
-        * { margin:0; padding:0; box-sizing:border-box; }
-        body { font-family:'Segoe UI',sans-serif; background:#f1f5f9; display:flex; justify-content:center; align-items:center; min-height:100vh; }
-        .card { background:white; padding:40px; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.1); width:100%; max-width:400px; }
-        .card h2 { margin-bottom:20px; color:#0f172a; }
-        .card input, .card select { width:100%; padding:12px; margin-bottom:15px; border:2px solid #e2e8f0; border-radius:8px; }
-        .card button { width:100%; padding:12px; background:#3b82f6; color:white; border:none; border-radius:8px; font-weight:bold; font-size:1rem; cursor:pointer; }
-        .card .link { margin-top:15px; text-align:center; }
-        .card .link a { color:#3b82f6; text-decoration:none; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1a11">
+  <title>Join OffGridPro | Register your location</title>
+  <style>
+    :root{--ink:#102116;--green:#236b40;--gold:#d7b56d;--muted:#738174;--line:#dce6da;--paper:#f2f5ef}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 10%,rgba(72,140,84,.12),transparent 32%),linear-gradient(135deg,#edf3eb,#f8f8f4);color:var(--ink);font-family:Inter,Manrope,Segoe UI,Arial,sans-serif;min-height:100vh}
+    .shell{width:min(1120px,calc(100% - 34px));margin:34px auto;display:grid;grid-template-columns:.82fr 1.18fr;gap:24px;align-items:stretch}
+    .brand-side{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:810px;overflow:hidden;padding:35px;border-radius:25px;background:radial-gradient(circle at 75% 20%,rgba(73,144,89,.26),transparent 35%),linear-gradient(155deg,#102c1b,#07130c 72%);color:#f1f6ee;box-shadow:0 26px 75px rgba(20,53,29,.18)}
+    .brand-side:after{position:absolute;right:-130px;bottom:45px;width:390px;height:390px;border:1px solid rgba(114,190,128,.19);border-radius:50%;content:"";box-shadow:0 0 0 35px rgba(114,190,128,.035),0 0 0 70px rgba(114,190,128,.025)}
+    .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-size:1.3rem;font-weight:850;letter-spacing:-.04em}.brand img{width:38px;height:38px;object-fit:contain}.brand span span{color:var(--gold)}
+    .brand-copy{position:relative;z-index:1;max-width:410px;margin:auto 0}.eyebrow{color:#89c896;font-size:.64rem;font-weight:850;letter-spacing:.17em}.brand-copy h1{margin:18px 0;font-size:clamp(2.7rem,5vw,4.4rem);line-height:.97;letter-spacing:-.065em}.brand-copy h1 span{color:#dcb967}.brand-copy p{max-width:385px;color:rgba(230,241,229,.68);font-size:.9rem;line-height:1.8}.brand-foot{position:relative;z-index:1;color:rgba(230,241,229,.4);font-size:.62rem;letter-spacing:.12em}
+    .form-card{padding:30px 32px;border:1px solid rgba(205,220,201,.8);border-radius:25px;background:rgba(255,255,255,.94);box-shadow:0 24px 70px rgba(30,67,38,.09)}
+    .form-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:23px}.form-top h2{margin:0;font-size:1.55rem;letter-spacing:-.045em}.form-top a{color:var(--green);font-size:.73rem;font-weight:800;text-decoration:none}.intro{margin:-13px 0 22px;color:var(--muted);font-size:.75rem;line-height:1.6}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:6px;margin-bottom:13px}.field label{color:#3b4a3e;font-size:.66rem;font-weight:800}.field input,.field select{width:100%;height:43px;padding:0 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font:500 .75rem Inter,Arial,sans-serif;outline:none}.field input:focus,.field select:focus{border-color:#6ba778;box-shadow:0 0 0 3px rgba(83,151,98,.1)}
+    .location-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0 9px}.location-head strong{font-size:.76rem}.location-head span{color:#809080;font-size:.6rem}.map-box{position:relative;height:230px;overflow:hidden;border:1px solid var(--line);border-radius:13px;background:linear-gradient(135deg,#e0e9dc,#cfddcf)}#register-map{width:100%;height:100%}.map-fallback{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:8px;padding:22px;color:#2d4b34;text-align:center;background:radial-gradient(circle at center,rgba(89,147,96,.12),transparent 55%)}.map-fallback[hidden]{display:none}.map-fallback strong{font-size:.8rem}.map-fallback span{max-width:290px;color:#627966;font-size:.63rem;line-height:1.5}.location-actions{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:9px}.location-actions button{padding:9px 12px;border:1px solid #d3e3d3;border-radius:8px;background:#eef6ed;color:#2f7144;font-size:.63rem;font-weight:800;cursor:pointer}.pin-state{color:#7e8b7e;font-size:.61rem}.pin-state.ready{color:#2e7548;font-weight:800}
+    .consent{display:flex;align-items:flex-start;gap:9px;margin:15px 0;padding:12px;border:1px solid #e3ebdf;border-radius:10px;background:#f7faf5;color:#667567;font-size:.61rem;line-height:1.55}.consent input{margin:2px 0 0;accent-color:#33784b}.consent a{color:#356e45}
+    .error{margin:0 0 14px;padding:10px 12px;border:1px solid #f0d3d0;border-radius:8px;background:#fff4f2;color:#a13b32;font-size:.69rem}.submit{width:100%;height:48px;border:0;border-radius:10px;background:linear-gradient(135deg,#234f32,#2c7547);color:#fff;font-size:.75rem;font-weight:850;letter-spacing:.02em;cursor:pointer;box-shadow:0 11px 22px rgba(41,103,59,.16)}.submit:hover{filter:brightness(1.08);transform:translateY(-1px)}.footnote{margin:12px 0 0;color:#9aa69a;font-size:.55rem;line-height:1.5;text-align:center}
+
+    .role-picker{display:grid;grid-template-columns:1fr 1fr;gap:8px}.role-choice{display:grid;gap:4px;padding:13px;border:1px solid var(--line);border-radius:11px;background:#fff;color:#324638;text-align:left;cursor:pointer;transition:.2s}.role-choice strong{font-size:.72rem}.role-choice small{font-size:.59rem;color:#879488}.role-choice.active{border-color:#33784b;background:#f0f7ef;box-shadow:0 0 0 3px rgba(51,120,75,.08)}.role-fields{padding:12px 13px 3px;border:1px solid #e4ebe1;border-radius:12px;background:#fbfcfa;margin:6px 0 13px}.role-fields[hidden]{display:none}
+
+    @media(max-width:850px){.shell{grid-template-columns:1fr;max-width:650px;margin:18px auto}.brand-side{min-height:245px;padding:24px}.brand-copy{margin:45px 0 15px}.brand-copy h1{font-size:2.6rem}.brand-foot{display:none}.form-card{padding:25px 22px}}
+    @media(max-width:500px){.shell{width:calc(100% - 20px);gap:13px}.brand-side{min-height:210px;border-radius:18px}.form-card{padding:22px 16px;border-radius:18px}.grid{grid-template-columns:1fr;gap:0}.map-box{height:205px}.location-head{align-items:flex-start;flex-direction:column;gap:4px}}
+  </style>
 </head>
 <body>
-    <div class="card">
-        <h2>📝 Register</h2>
-        <form method="POST">
-            <input type="text" name="name" placeholder="Full Name" required>
-            <input type="email" name="email" placeholder="Email" required>
-            <input type="password" name="password" placeholder="Password" required>
-            <select name="role" required>
-                <option value="producer">☀️ Producer (I have solar)</option>
-                <option value="consumer">🏪 Consumer (I need power)</option>
-            </select>
-            <button type="submit">Register</button>
-        </form>
-        <div class="link">Already have an account? <a href="/login">Log In</a></div>
-    </div>
+  <main class="shell">
+    <section class="brand-side">
+      <a class="brand" href="/"><img src="/static/brand/offgridpro-emblem.webp" alt=""><span>OffGrid<span>Pro</span></span></a>
+      <div class="brand-copy"><div class="eyebrow">ENERGY WITHOUT BOUNDARIES.</div>{% if initial_role == 'consumer' %}<h1>Find a better<br><span>way to power your day.</span></h1><p>Tell us what you need powered and where you are. We’ll use your location and demand profile to identify the right local supply opportunity.</p>{% else %}<h1>Put your solar<br><span>to work.</span></h1><p>Tell us about the system you already own. We’ll help assess eligible surplus and connect your interest with nearby power demand.</p>{% endif %}</div>
+      <div class="brand-foot">LOCAL ENERGY · INTELLIGENT COORDINATION · SHARED VALUE</div>
+    </section>
+    <section class="form-card">
+      <div class="form-top"><h2>Create your account</h2><a href="/login">Already registered? Sign in →</a></div>
+      <p class="intro">Choose your side of the network, share a few useful details and pin your approximate area. Your signup helps reveal where local supply and demand can meet.</p>
+      {% if error %}<div class="error">{{ error }}</div>{% endif %}
+      <form method="POST" id="ogp-register-form">
+        <div class="grid">
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" maxlength="90" required autocomplete="name"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" maxlength="160" required autocomplete="email"></div>
+        </div>
+        <div class="field"><label>Choose your path</label><div class="role-picker" role="group" aria-label="Choose producer or consumer">
+          <button type="button" class="role-choice" data-role-choice="producer"><strong>☼ I have solar</strong><small>Earn from eligible surplus</small></button>
+          <button type="button" class="role-choice" data-role-choice="consumer"><strong>⌂ I need power</strong><small>Find local daytime supply</small></button>
+        </div><select id="role" name="role" required hidden><option value="producer">producer</option><option value="consumer">consumer</option></select></div>
+        <div class="grid">
+          <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" minlength="8" placeholder="At least 8 characters" required autocomplete="new-password"></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="+234…" maxlength="25" autocomplete="tel"></div>
+        </div>
+        <div id="producer-fields" class="role-fields">
+          <div class="grid">
+            <div class="field"><label for="capacity">Solar / inverter capacity</label><input id="capacity" name="capacity" type="text" maxlength="40" placeholder="e.g. 5 kW"></div>
+            <div class="field"><label for="excess">Typical daytime surplus (estimate)</label><input id="excess" name="excess" type="text" maxlength="40" placeholder="e.g. 3 kWh/day"></div>
+          </div>
+          <div class="field"><label for="participant_tier">Participation path</label><select id="participant_tier" name="participant_tier"><option value="unassigned">Help me choose after assessment</option><option value="gold">Gold producer</option><option value="silver">Silver producer</option></select></div>
+        </div>
+        <div id="consumer-fields" class="role-fields" hidden>
+          <div class="grid">
+            <div class="field"><label for="business">Home or business type</label><input id="business" name="business" type="text" maxlength="80" placeholder="e.g. Home, shop, cold room"></div>
+            <div class="field"><label for="excess-consumer">Main daytime power need</label><input id="consumer_need" name="consumer_need" type="text" maxlength="120" placeholder="e.g. Fridge, fans, POS, freezer"></div>
+          </div>
+          <input type="hidden" name="participant_tier_consumer" value="bronze">
+        </div>
+        <div class="field"><label for="location_label">Area / estate / neighbourhood</label><input id="location_label" name="location_label" type="text" placeholder="e.g. New Haven, Enugu" maxlength="120" required autocomplete="address-level2"></div>
+        <div class="location-head"><strong>Drop your location pin</strong><span>Tap the map or use your current location</span></div>
+        <div class="map-box"><div id="register-map" aria-label="Map to select your approximate location"></div><div class="map-fallback" id="register-map-fallback"><strong>Location map is not connected yet</strong><span>Add a Google Maps JavaScript API key to enable map pins. You can still register your area for now.</span></div></div>
+        <div class="location-actions"><button type="button" id="use-current-location">◎ Use my current location</button><span id="pin-state" class="pin-state">No map pin selected</span></div>
+        <input type="hidden" name="location_lat" id="location_lat"><input type="hidden" name="location_lng" id="location_lng">
+        <label class="consent"><input type="checkbox" name="location_share" value="1" required><span>I agree that OffGridPro may use my approximate location and participant type for local network matching and site planning. Public maps will show grouped area-level signals only—not my exact pin, name, email or contact details.</span></label>
+        <button type="submit" class="submit">Create my OffGridPro account <span aria-hidden="true">↗</span></button>
+        <p class="footnote">Your precise map point is used for network planning and matching. The public map only displays aggregated clusters.</p>
+      </form>
+    </section>
+  </main>
+  <script>
+    (function(){
+      const initialRole = {{ (initial_role or 'producer')|tojson }};
+      const initialTier = {{ (initial_tier or 'unassigned')|tojson }};
+      const roleSelect = document.getElementById('role');
+      const producerFields = document.getElementById('producer-fields');
+      const consumerFields = document.getElementById('consumer-fields');
+      const tierSelect = document.getElementById('participant_tier');
+      function setRole(role){
+        const value = role === 'consumer' ? 'consumer' : 'producer';
+        roleSelect.value = value;
+        producerFields.hidden = value !== 'producer';
+        consumerFields.hidden = value !== 'consumer';
+        document.querySelectorAll('[data-role-choice]').forEach(button=>button.classList.toggle('active',button.dataset.roleChoice===value));
+      }
+      document.querySelectorAll('[data-role-choice]').forEach(button=>button.addEventListener('click',()=>setRole(button.dataset.roleChoice)));
+      if(tierSelect && ['gold','silver'].includes(initialTier)) tierSelect.value = initialTier;
+      setRole(initialRole);
+    })();
+
+    window.OGP_REGISTER_MAP_CONFIG = { apiKey: {{ maps_api_key|tojson }}, mapId: {{ maps_map_id|tojson }} };
+    let registerMap = null, registerPin = null, RegisterAdvancedMarker = null;
+    function setRegisterPin(latLng) {
+      const lat = typeof latLng.lat === 'function' ? latLng.lat() : latLng.lat;
+      const lng = typeof latLng.lng === 'function' ? latLng.lng() : latLng.lng;
+      document.getElementById('location_lat').value = Number(lat).toFixed(7);
+      document.getElementById('location_lng').value = Number(lng).toFixed(7);
+      document.getElementById('pin-state').textContent = `Pin selected · ${Number(lat).toFixed(4)}, ${Number(lng).toFixed(4)}`;
+      document.getElementById('pin-state').classList.add('ready');
+      const point = { lat: Number(lat), lng: Number(lng) };
+      if (registerMap && RegisterAdvancedMarker && !registerPin) {
+        registerPin = new RegisterAdvancedMarker({ map: registerMap, position: point, gmpDraggable: true, title: 'Drag to adjust your approximate location' });
+        registerPin.addEventListener('gmp-dragend', () => {
+          if (registerPin && registerPin.position) setRegisterPin(registerPin.position);
+        });
+      } else if (registerPin) {
+        registerPin.position = point;
+      }
+    }
+    window.initOffGridProRegisterMap = async function() {
+      const [{ Map }, { AdvancedMarkerElement }] = await Promise.all([google.maps.importLibrary('maps'), google.maps.importLibrary('marker')]);
+      RegisterAdvancedMarker = AdvancedMarkerElement;
+      const start = { lat: 6.4541, lng: 7.4982 };
+      registerMap = new Map(document.getElementById('register-map'), { center: start, zoom: 12, mapId: window.OGP_REGISTER_MAP_CONFIG.mapId || 'DEMO_MAP_ID', mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false });
+      document.getElementById('register-map-fallback').hidden = true;
+      registerMap.addListener('click', (event) => { if (event.latLng) setRegisterPin(event.latLng); });
+    };
+    (function(){
+      const config = window.OGP_REGISTER_MAP_CONFIG || {};
+      if (config.apiKey) {
+        const script = document.createElement('script');
+        script.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(config.apiKey)}&v=weekly&loading=async&callback=initOffGridProRegisterMap`;
+        script.async = true; script.defer = true;
+        script.onerror = () => { document.getElementById('register-map-fallback').hidden = false; };
+        document.head.appendChild(script);
+      }
+      document.getElementById('use-current-location').addEventListener('click', () => {
+        const status = document.getElementById('pin-state');
+        if (!navigator.geolocation) { status.textContent = 'Location access is not supported by this browser.'; return; }
+        status.textContent = 'Finding your location…';
+        navigator.geolocation.getCurrentPosition((position) => {
+          const point = { lat: position.coords.latitude, lng: position.coords.longitude };
+          if (registerMap) { registerMap.setCenter(point); registerMap.setZoom(15); setRegisterPin(point); }
+          else { document.getElementById('location_lat').value = point.lat.toFixed(7); document.getElementById('location_lng').value = point.lng.toFixed(7); status.textContent = 'Location captured'; status.classList.add('ready'); }
+        }, () => { status.textContent = 'Location access was not granted. Tap the map or enter your area.'; }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 300000 });
+      });
+      document.getElementById('ogp-register-form').addEventListener('submit', (event) => {
+        const keyPresent = Boolean(config.apiKey);
+        const lat = document.getElementById('location_lat').value;
+        const lng = document.getElementById('location_lng').value;
+        if (keyPresent && (!lat || !lng)) { event.preventDefault(); alert('Please drop a pin on the map or use your current location before registering.'); }
+      });
+    })();
+  </script>
 </body>
 </html>

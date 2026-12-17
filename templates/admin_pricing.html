@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1a11">
+<title>Pricing Rules · OffGridPro</title>
+<style>
+:root{--ink:#102116;--forest:#183c28;--green:#277a4b;--gold:#dcb86c;--muted:#738174;--line:#e0e8de;--paper:#f3f6f1;--white:#fff;--danger:#a5433d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+.top{height:68px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;background:#0a1b11;color:#eef5ee;position:sticky;top:0;z-index:10}.brand{font-weight:900;letter-spacing:-.04em}.brand span{color:var(--gold)}.top a{color:#d5e2d4;text-decoration:none;font-size:.75rem;font-weight:800}.top-actions{display:flex;gap:20px;align-items:center}
+.page{width:min(1440px,calc(100% - 38px));margin:30px auto}.head{display:flex;justify-content:space-between;gap:20px;align-items:flex-end;margin-bottom:24px}.eyebrow{color:var(--green);font-size:.62rem;font-weight:900;letter-spacing:.17em}.head h1{margin:8px 0 8px;font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.07em;line-height:1}.head p{max-width:740px;margin:0;color:var(--muted);font-size:.8rem;line-height:1.65}.head-note{padding:9px 13px;border:1px solid #d7e4d5;border-radius:999px;background:#fff;color:#3a7049;font-size:.62rem;font-weight:900;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(380px,.9fr) minmax(0,1.1fr);gap:16px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 30px rgba(20,49,27,.045);overflow:hidden}.card-head{padding:17px 19px;border-bottom:1px solid #edf1eb;display:flex;justify-content:space-between;align-items:center;gap:12px}.card-head strong{font-size:.83rem}.card-head small{color:#89958a;font-size:.62rem}.form{padding:18px}.section-kicker{margin:8px 0 12px;color:#2c7445;font-size:.58rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.field{display:grid;gap:5px;margin-bottom:12px}.field label{font-size:.63rem;font-weight:800;color:#425346}.field input,.field select{width:100%;height:40px;border:1px solid #dce6da;border-radius:8px;background:#fff;padding:0 10px;color:#1a2b1e;font:500 .72rem Inter,Arial,sans-serif;outline:none}.field input:focus,.field select:focus{border-color:#5a9a6b;box-shadow:0 0 0 3px rgba(66,142,82,.1)}.hint{color:#8a968b;font-size:.57rem;line-height:1.4}.switch-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0 14px;color:#607064;font-size:.65rem}.switch-row input{accent-color:#26784a}.buttons{display:flex;gap:8px}.btn{border:0;border-radius:9px;padding:11px 16px;background:#286d43;color:#fff;font-size:.7rem;font-weight:900;cursor:pointer}.btn:hover{filter:brightness(1.06)}.btn.secondary{border:1px solid #d9e3d7;background:#f5f8f4;color:#3c6144}.btn.danger{background:#f8ecea;color:#a6453f;border:1px solid #eed1ce}.status{min-height:18px;margin:10px 0 0;color:#738174;font-size:.63rem}.status.error{color:var(--danger)}
+.rule-list{padding:0}.rule{padding:16px 18px;border-bottom:1px solid #edf1eb;display:grid;gap:10px}.rule:last-child{border-bottom:0}.rule-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.rule-top strong{font-size:.78rem}.rule-top small{display:block;margin-top:4px;color:#879488;font-size:.59rem}.state{padding:4px 7px;border-radius:6px;background:#e8f4e9;color:#34794c;font-size:.54rem;font-weight:900;text-transform:uppercase}.state.off{background:#f2f2ef;color:#8c938b}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.metric{padding:9px;border:1px solid #edf1eb;border-radius:8px;background:#fafcf9}.metric span{display:block;color:#879388;font-size:.5rem}.metric b{display:block;margin-top:4px;font-size:.72rem}.rule-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}.rule-bottom small{color:#8c978c;font-size:.57rem}.rule-actions{display:flex;gap:6px}.rule-actions button{padding:7px 10px;border-radius:7px;font-size:.6rem}.empty{padding:34px 20px;color:#8a968b;text-align:center;font-size:.72rem;line-height:1.6}.notice{margin:18px 0;padding:13px 15px;border-left:3px solid var(--gold);background:#fff9eb;color:#75623d;font-size:.66rem;line-height:1.55}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}.head-note{white-space:normal}}
+@media(max-width:540px){.page{width:calc(100% - 18px);margin:17px auto}.top{padding:0 13px}.top-actions{gap:10px}.top a{font-size:.62rem}.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.form{padding:14px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">OffGrid<span>Pro</span> / Pricing rules</div><div class="top-actions"><a href="/admin">Admin dashboard</a><a href="/logout">Log out ↗</a></div></header>
+<main class="page">
+  <div class="head"><div><div class="eyebrow">COMMERCIAL CONTROL · INTERNAL</div><h1>Configure the local deal.</h1><p>Build pricing profiles around the actual producer tier, consumer tier, energy mode and local DisCo benchmark. Leave figures blank until the commercial model is approved.</p></div><div class="head-note">NO DEFAULT TARIFFS OR DISCOUNTS</div></div>
+  <div class="notice"><strong>Pricing architecture:</strong> a rule defines the customer energy rate, grid reference, producer share, OffGridPro share, other fees and any storage premium. New trades should use a matched active rule and save its terms as a transaction snapshot. This page does not set a nationwide flat rate.</div>
+  <div class="layout">
+    <section class="card">
+      <div class="card-head"><strong id="form-title">Create a pricing profile</strong><small>Cluster × tier × energy mode</small></div>
+      <form id="pricing-form" class="form">
+        <input type="hidden" id="rule-id">
+        <div class="field"><label for="rule-name">Rule name</label><input id="rule-name" maxlength="100" placeholder="e.g. Yaba · Gold to Bronze · Direct solar" required></div>
+        <div class="grid">
+          <div class="field"><label for="cluster-key">Cluster / area key</label><input id="cluster-key" maxlength="120" value="*" required><span class="hint">Use * for a general rule, or match a registered area/cluster key.</span></div>
+          <div class="field"><label for="pricing-mode">Pricing condition</label><select id="pricing-mode"><option value="cluster">Cluster rate</option><option value="time_window">Time-window rate</option><option value="negotiated">Negotiated offer</option></select></div>
+        </div>
+        <div class="grid">
+          <div class="field"><label for="producer-tier">Producer tier</label><select id="producer-tier"><option value="all">Any producer tier</option><option value="gold">Gold producer</option><option value="silver">Silver producer</option></select></div>
+          <div class="field"><label for="consumer-tier">Consumer tier</label><select id="consumer-tier"><option value="all">Any consumer tier</option><option value="bronze">Bronze consumer</option></select></div>
+        </div>
+        <div class="field"><label for="energy-mode">Energy mode</label><select id="energy-mode"><option value="direct_solar">Direct daytime solar</option><option value="battery_backed">Battery-backed supply</option><option value="any">Any eligible energy mode</option></select></div>
+        <div class="section-kicker">Grid reference and customer rate</div>
+        <div class="grid">
+          <div class="field"><label for="disco-name">DisCo / tariff provider</label><input id="disco-name" maxlength="100" placeholder="e.g. Eko Electricity Distribution"></div>
+          <div class="field"><label for="disco-band">Tariff band</label><input id="disco-band" maxlength="24" placeholder="e.g. A, B, C…"></div>
+        </div>
+        <div class="grid">
+          <div class="field"><label for="disco-rate">Grid benchmark (₦/kWh)</label><input id="disco-rate" type="number" min="0" max="100000" step="0.01" placeholder="Enter after research"></div>
+          <div class="field"><label for="customer-rate">OffGridPro customer rate (₦/kWh)</label><input id="customer-rate" type="number" min="0" max="100000" step="0.01" placeholder="Enter approved rate"></div>
+        </div>
+        <div class="grid" id="time-fields" hidden>
+          <div class="field"><label for="time-start">Time window start</label><input id="time-start" type="time"></div>
+          <div class="field"><label for="time-end">Time window end</label><input id="time-end" type="time"></div>
+        </div>
+        <div class="section-kicker">Revenue split and fees</div>
+        <div class="grid">
+          <div class="field"><label for="producer-share">Producer share (%)</label><input id="producer-share" type="number" min="0" max="100" step="0.01" placeholder="Not set"></div>
+          <div class="field"><label for="platform-share">OffGridPro share (%)</label><input id="platform-share" type="number" min="0" max="100" step="0.01" placeholder="Not set"></div>
+        </div>
+        <div class="grid">
+          <div class="field"><label for="other-fee">Other fee share (%)</label><input id="other-fee" type="number" min="0" max="100" step="0.01" placeholder="Set only if applicable"></div>
+          <div class="field"><label for="service-fee">Service fee (₦/kWh)</label><input id="service-fee" type="number" min="0" max="100000" step="0.01" placeholder="Optional"></div>
+        </div>
+        <div class="field"><label for="storage-premium">Battery-backed premium (₦/kWh)</label><input id="storage-premium" type="number" min="0" max="100000" step="0.01" placeholder="Optional; set only when applicable"></div>
+        <div class="grid">
+          <div class="field"><label for="effective-from">Effective from</label><input id="effective-from" type="date"></div>
+          <div class="field"><label for="effective-until">Effective until</label><input id="effective-until" type="date"></div>
+        </div>
+        <div class="switch-row"><label><input type="checkbox" id="active" checked> Active rule</label><span>Revenue shares must total 100% before trades can use this rule.</span></div>
+        <div class="buttons"><button class="btn" type="submit">Save pricing profile</button><button class="btn secondary" id="reset-form" type="button">Clear form</button></div>
+        <div class="status" id="form-status" aria-live="polite"></div>
+      </form>
+    </section>
+    <section class="card">
+      <div class="card-head"><strong>Configured pricing profiles</strong><small id="rule-count">Loading…</small></div>
+      <div class="rule-list" id="rule-list"><div class="empty">Loading pricing rules…</div></div>
+    </section>
+  </div>
+</main>
+<script>
+(() => {
+  const form=document.getElementById('pricing-form'), list=document.getElementById('rule-list'), status=document.getElementById('form-status');
+  const field=id=>document.getElementById(id);
+  const fmt=value => value===null||value===undefined||value===''?'—':`₦${Number(value).toLocaleString('en-NG',{minimumFractionDigits:2,maximumFractionDigits:2})}`;
+  const pct=value => value===null||value===undefined||value===''?'—':`${Number(value).toLocaleString('en-NG',{maximumFractionDigits:2})}%`;
+  const readNumber=id=>field(id).value===''?null:Number(field(id).value);
+  function clearForm(){form.reset();field('rule-id').value='';field('cluster-key').value='*';field('form-title').textContent='Create a pricing profile';field('active').checked=true;field('time-fields').hidden=true;status.textContent='';status.className='status';}
+  function writeForm(rule){
+    field('rule-id').value=rule.id;field('rule-name').value=rule.rule_name||'';field('cluster-key').value=rule.cluster_key||'*';field('pricing-mode').value=rule.pricing_mode||'cluster';
+    field('producer-tier').value=rule.producer_tier||'all';field('consumer-tier').value=rule.consumer_tier||'all';field('energy-mode').value=rule.energy_mode||'direct_solar';
+    field('disco-name').value=rule.disco_name||'';field('disco-band').value=rule.disco_band||'';field('disco-rate').value=rule.disco_reference_rate??'';field('customer-rate').value=rule.customer_rate_per_kwh??'';
+    field('time-start').value=rule.time_window_start||'';field('time-end').value=rule.time_window_end||'';field('producer-share').value=rule.producer_share_pct??'';field('platform-share').value=rule.platform_share_pct??'';field('other-fee').value=rule.other_fee_pct??'';field('service-fee').value=rule.service_fee_per_kwh??'';field('storage-premium').value=rule.storage_premium_per_kwh??'';field('effective-from').value=rule.effective_from||'';field('effective-until').value=rule.effective_until||'';field('active').checked=Boolean(rule.active);field('form-title').textContent=`Edit profile #${rule.id}`;field('time-fields').hidden=field('pricing-mode').value!=='time_window';window.scrollTo({top:0,behavior:'smooth'});
+  }
+  async function refresh(){
+    const response=await fetch('/api/admin/pricing-rules',{cache:'no-store'});if(!response.ok)throw new Error('Unable to load pricing profiles.');
+    const data=await response.json(), rules=Array.isArray(data.rules)?data.rules:[];field('rule-count').textContent=`${rules.length} profile${rules.length===1?'':'s'}`;
+    if(!rules.length){list.innerHTML='<div class="empty">No pricing profiles are configured yet. Create one after the commercial terms have been reviewed.</div>';return;}
+    list.replaceChildren();
+    rules.forEach(rule=>{
+      const card=document.createElement('article');card.className='rule';
+      const top=document.createElement('div');top.className='rule-top';const title=document.createElement('div');
+      const strong=document.createElement('strong');strong.textContent=rule.rule_name||`Pricing profile #${rule.id}`;
+      const meta=document.createElement('small');meta.textContent=`${rule.cluster_key||'*'} · ${String(rule.producer_tier||'all').toUpperCase()} → ${String(rule.consumer_tier||'all').toUpperCase()} · ${(rule.energy_mode||'direct_solar').replace('_',' ')}`;title.append(strong,meta);
+      const state=document.createElement('span');state.className=`state ${rule.active?'':'off'}`;state.textContent=rule.active?'Active':'Paused';top.append(title,state);
+      const metrics=document.createElement('div');metrics.className='metrics';
+      [['Grid benchmark',fmt(rule.disco_reference_rate)],['Customer rate',fmt(rule.customer_rate_per_kwh)],['Producer share',pct(rule.producer_share_pct)],['OffGridPro share',pct(rule.platform_share_pct)]].forEach(([label,value])=>{const m=document.createElement('div');m.className='metric';const l=document.createElement('span');l.textContent=label;const v=document.createElement('b');v.textContent=value;m.append(l,v);metrics.append(m);});
+      const bottom=document.createElement('div');bottom.className='rule-bottom';const foot=document.createElement('small');foot.textContent=`${rule.disco_name||'DisCo not set'} · Band ${rule.disco_band||'—'} · ${rule.pricing_mode||'cluster'}`;
+      const actions=document.createElement('div');actions.className='rule-actions';const edit=document.createElement('button');edit.className='btn secondary';edit.type='button';edit.textContent='Edit';edit.addEventListener('click',()=>writeForm(rule));const del=document.createElement('button');del.className='btn danger';del.type='button';del.textContent='Delete';del.addEventListener('click',async()=>{if(!confirm('Delete this pricing profile?'))return;const res=await fetch(`/api/admin/pricing-rules/${rule.id}`,{method:'DELETE'});if(!res.ok){alert('Could not delete the rule.');return;}await refresh();});actions.append(edit,del);bottom.append(foot,actions);card.append(top,metrics,bottom);list.append(card);
+    });
+  }
+  field('pricing-mode').addEventListener('change',()=>{field('time-fields').hidden=field('pricing-mode').value!=='time_window';});
+  field('reset-form').addEventListener('click',clearForm);
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();status.className='status';status.textContent='Saving rule…';
+    const producer=readNumber('producer-share'),platform=readNumber('platform-share'),other=readNumber('other-fee')??0;
+    if(producer!==null&&platform!==null&&Math.abs(producer+platform+other-100)>.01){status.className='status error';status.textContent='Producer, OffGridPro and other fee shares must total 100%.';return;}
+    const body={id:field('rule-id').value?Number(field('rule-id').value):null,rule_name:field('rule-name').value.trim(),cluster_key:field('cluster-key').value.trim()||'*',pricing_mode:field('pricing-mode').value,producer_tier:field('producer-tier').value,consumer_tier:field('consumer-tier').value,energy_mode:field('energy-mode').value,disco_name:field('disco-name').value.trim(),disco_band:field('disco-band').value.trim(),disco_reference_rate:readNumber('disco-rate'),customer_rate_per_kwh:readNumber('customer-rate'),time_window_start:field('time-start').value,time_window_end:field('time-end').value,producer_share_pct:producer,platform_share_pct:platform,other_fee_pct:other,service_fee_per_kwh:readNumber('service-fee'),storage_premium_per_kwh:readNumber('storage-premium'),effective_from:field('effective-from').value,effective_until:field('effective-until').value,active:field('active').checked};
+    try{const response=await fetch('/api/admin/pricing-rules',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not save pricing profile.');status.textContent='Pricing profile saved.';clearForm();await refresh();}catch(error){status.className='status error';status.textContent=error.message;}
+  });
+  refresh().catch(error=>{list.textContent=error.message;field('rule-count').textContent='Unavailable';});
+})();
+</script>
+</body>
+</html>
