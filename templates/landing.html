@@ -878,13 +878,12 @@
 @media(prefers-reduced-motion:reduce){.ogp-site *,.ogp-site *:before,.ogp-site *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 </style>
+<link id="offgridpro-story3d-v4-css" rel="stylesheet" href="{{ url_for('static', filename='css/offgridpro-story3d-v4.css') }}">
 </head>
 <body>
-<!-- Approved fluid brand reveal -->
-<div id="offgridpro-entry" class="og-entry" role="img" aria-label="OffGridPro — Energy Without Boundaries">
-<svg class="og-entry__ribbons" viewBox="0 0 1200 900" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="og-entry-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e69a"/><stop offset=".48" stop-color="#19c88b"/><stop offset=".78" stop-color="#e6b65a"/><stop offset="1" stop-color="#dfe9e3"/></linearGradient><filter id="og-entry-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<path class="og-entry__ribbon" pathLength="1" d="M -90 70 C 130 80 205 220 365 322 S 515 425 600 450"/><path class="og-entry__ribbon" pathLength="1" d="M 1280 65 C 1070 95 1030 238 870 332 S 700 420 600 450"/><path class="og-entry__ribbon" pathLength="1" d="M -100 850 C 120 790 225 675 375 572 S 520 477 600 450"/><path class="og-entry__ribbon" pathLength="1" d="M 1300 840 C 1080 770 990 670 830 568 S 685 475 600 450"/><path class="og-entry__ribbon" pathLength="1" d="M 510 -100 C 520 90 550 190 600 280 S 640 390 600 450"/><path class="og-entry__ribbon" pathLength="1" d="M 720 1000 C 690 805 660 690 620 590 S 590 500 600 450"/></svg>
-<div class="og-entry__content"><img class="og-entry__mark" src="{{ url_for('static', filename='brand/offgridpro-emblem.webp') }}" alt=""><p class="og-entry__wordmark">OffGrid<span class="og-entry__wordmark-pro">Pro</span></p><p class="og-entry__tagline"><span>Energy</span> Without Boundaries</p></div></div>
+<!-- OffGridPro 3D energy-network story intro -->
+<!-- OffGridPro V4.1.1 cinematic splash mount -->
+<div id="offgridpro-entry" class="og3d-pending" aria-hidden="true" aria-label="OffGridPro local energy story"></div>
 <!-- ===== NAV ===== -->
 <div class="ogp-site" id="top">
   <header class="ogp-nav-wrap">
@@ -1265,23 +1264,6 @@
   };
 </script>
 
-<script id="offgridpro-splash-runtime">
-(() => {
-  const entry = document.getElementById('offgridpro-entry');
-  if (!entry) return;
-  let seen = false;
-  try {
-    seen = sessionStorage.getItem('offgridpro-entry-seen') === '1';
-    sessionStorage.setItem('offgridpro-entry-seen', '1');
-  } catch (_) { /* session storage can be unavailable in private contexts */ }
-  if (seen) { entry.remove(); return; }
-  const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  window.setTimeout(() => {
-    entry.classList.add('is-leaving');
-    window.setTimeout(() => entry.remove(), reduced ? 80 : 720);
-  }, reduced ? 900 : 4300);
-})();
-</script>
 <script id="ogp-interactive-upgrade-js">
 (() => {
   "use strict";
@@ -1771,4 +1753,5 @@
 })();
 
 </script>
+<script id="offgridpro-story3d-v4-js" src="{{ url_for('static', filename='js/offgridpro-story3d-v4.js') }}" defer></script>
 </body></html>
